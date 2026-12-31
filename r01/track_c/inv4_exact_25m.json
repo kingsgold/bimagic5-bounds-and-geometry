@@ -1,0 +1,12 @@
+{
+  "N_max": 25000000,
+  "S2_max": 50000000,
+  "elapsed_sec": 64.8637,
+  "n_ge4_count": 748080,
+  "configs": 784527840,
+  "r0_hits": 2500260,
+  "all12_quad_hits": 0,
+  "valid_25_count": 0,
+  "valid_solutions": [],
+  "sample_collision_24_of_24": []
+}

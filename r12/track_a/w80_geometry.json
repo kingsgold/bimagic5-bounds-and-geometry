@@ -1,0 +1,738 @@
+{
+  "surface": "phi(W_80) subset P^13 (deg 56)",
+  "C56_curve_sections": {
+    "1000003": {
+      "p": 1000003,
+      "seed": 12345,
+      "I_160": {
+        "proj_dim": 1,
+        "degree": 160,
+        "arith_genus": 241,
+        "chi": -240
+      },
+      "C_80_Ominus": {
+        "proj_dim": 1,
+        "degree": 80,
+        "arith_genus": 121,
+        "chi": -120,
+        "reduced_numerator": [
+          1,
+          11,
+          28,
+          28,
+          11,
+          1
+        ]
+      },
+      "C_68_after_h44": {
+        "proj_dim": 1,
+        "degree": 68,
+        "arith_genus": 91,
+        "chi": -90,
+        "reduced_numerator": [
+          1,
+          11,
+          27,
+          23,
+          6
+        ]
+      },
+      "C_56": {
+        "proj_dim": 1,
+        "degree": 56,
+        "arith_genus": 61,
+        "chi": -60,
+        "reduced_numerator": [
+          1,
+          11,
+          26,
+          18,
+          1,
+          -1
+        ],
+        "numerator_full": [
+          1,
+          0,
+          -40,
+          172,
+          -252,
+          -144,
+          1056,
+          -1540,
+          726,
+          704,
+          -1320,
+          868,
+          -220,
+          -48,
+          48,
+          -12,
+          1
+        ],
+        "n_gb": 90,
+        "gb_deg_dist": [
+          [
+            2,
+            40
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            18
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "generated_by_40_quadrics": true
+      },
+      "cross_checks": {
+        "U44_cap_Ominus_H": {
+          "proj_dim": 1,
+          "degree": 12,
+          "arith_genus": 7,
+          "chi": -6
+        },
+        "C56_cap_U44": {
+          "proj_dim": 0,
+          "degree": 24,
+          "aff_quot_dim": 24,
+          "sqf_gcd_deg": 0,
+          "ddf": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              8,
+              1
+            ]
+          ]
+        },
+        "C56_cap_U75": {
+          "proj_dim": 0,
+          "degree": 24
+        },
+        "mayer_vietoris_chi_check": true
+      },
+      "smoothness_check": {
+        "num_11quadric_sets": 2,
+        "total_nonzero_11x11_minors": 156,
+        "minor_compute_sec": 32.01,
+        "f4_sing_sec": 4.3,
+        "sing_locus_complete": true,
+        "sing_locus_proj_dim": -1,
+        "sing_locus_affine_dim": 0,
+        "is_smooth_over_Fbar": true
+      },
+      "elapsed_s": 89.91
+    },
+    "1000033": {
+      "p": 1000033,
+      "seed": 54321,
+      "I_160": {
+        "proj_dim": 1,
+        "degree": 160,
+        "arith_genus": 241,
+        "chi": -240
+      },
+      "C_80_Ominus": {
+        "proj_dim": 1,
+        "degree": 80,
+        "arith_genus": 121,
+        "chi": -120,
+        "reduced_numerator": [
+          1,
+          11,
+          28,
+          28,
+          11,
+          1
+        ]
+      },
+      "C_68_after_h44": {
+        "proj_dim": 1,
+        "degree": 68,
+        "arith_genus": 91,
+        "chi": -90,
+        "reduced_numerator": [
+          1,
+          11,
+          27,
+          23,
+          6
+        ]
+      },
+      "C_56": {
+        "proj_dim": 1,
+        "degree": 56,
+        "arith_genus": 61,
+        "chi": -60,
+        "reduced_numerator": [
+          1,
+          11,
+          26,
+          18,
+          1,
+          -1
+        ],
+        "numerator_full": [
+          1,
+          0,
+          -40,
+          172,
+          -252,
+          -144,
+          1056,
+          -1540,
+          726,
+          704,
+          -1320,
+          868,
+          -220,
+          -48,
+          48,
+          -12,
+          1
+        ],
+        "n_gb": 90,
+        "gb_deg_dist": [
+          [
+            2,
+            40
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            18
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "generated_by_40_quadrics": true
+      },
+      "cross_checks": {
+        "U44_cap_Ominus_H": {
+          "proj_dim": 1,
+          "degree": 12,
+          "arith_genus": 7,
+          "chi": -6
+        },
+        "C56_cap_U44": {
+          "proj_dim": 0,
+          "degree": 24,
+          "aff_quot_dim": 24,
+          "sqf_gcd_deg": 0,
+          "ddf": [
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ]
+          ]
+        },
+        "C56_cap_U75": {
+          "proj_dim": 0,
+          "degree": 24
+        },
+        "mayer_vietoris_chi_check": true
+      },
+      "smoothness_check": {
+        "num_11quadric_sets": 2,
+        "total_nonzero_11x11_minors": 156,
+        "minor_compute_sec": 33.58,
+        "f4_sing_sec": 4.01,
+        "sing_locus_complete": true,
+        "sing_locus_proj_dim": -1,
+        "sing_locus_affine_dim": 0,
+        "is_smooth_over_Fbar": true
+      },
+      "elapsed_s": 92.7
+    }
+  },
+  "fano_lines_and_conics_F1000003": {
+    "p": 1000003,
+    "num_points_tested": 8,
+    "all_smooth_jrank11": true,
+    "any_line_through_tested_points": false,
+    "any_conic_through_tested_points": false,
+    "points": [
+      {
+        "label": "slice_0_pt0",
+        "P14_proj": [
+          1,
+          196606,
+          709809,
+          159064,
+          228319,
+          869434,
+          141232,
+          895854,
+          717155,
+          983146,
+          471690,
+          906070,
+          177347,
+          556593
+        ],
+        "jrank_25": 11,
+        "tan_dim_V0": 3,
+        "line_monomial_rank": 3,
+        "line_charts_unit": {
+          "c1_eq_1": true,
+          "c2_eq_1": true
+        },
+        "has_any_line_over_Fbar": false,
+        "conic_charts": {
+          "c1_eq_1": {
+            "nvars": 4,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.0035
+          },
+          "c2_eq_1": {
+            "nvars": 3,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.0026
+          }
+        },
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "label": "slice_2_pt0",
+        "P14_proj": [
+          1,
+          9287,
+          853843,
+          534386,
+          482609,
+          956502,
+          392257,
+          563652,
+          388515,
+          166134,
+          672497,
+          559782,
+          585760,
+          143485
+        ],
+        "jrank_25": 11,
+        "tan_dim_V0": 3,
+        "line_monomial_rank": 3,
+        "line_charts_unit": {
+          "c1_eq_1": true,
+          "c2_eq_1": true
+        },
+        "has_any_line_over_Fbar": false,
+        "conic_charts": {
+          "c1_eq_1": {
+            "nvars": 4,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.0037
+          },
+          "c2_eq_1": {
+            "nvars": 3,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.0025
+          }
+        },
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "label": "slice_5_pt0",
+        "P14_proj": [
+          1,
+          858039,
+          449292,
+          397650,
+          960528,
+          77700,
+          459458,
+          454791,
+          220304,
+          775455,
+          169868,
+          964466,
+          542053,
+          102810
+        ],
+        "jrank_25": 11,
+        "tan_dim_V0": 3,
+        "line_monomial_rank": 3,
+        "line_charts_unit": {
+          "c1_eq_1": true,
+          "c2_eq_1": true
+        },
+        "has_any_line_over_Fbar": false,
+        "conic_charts": {
+          "c1_eq_1": {
+            "nvars": 4,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.0029
+          },
+          "c2_eq_1": {
+            "nvars": 3,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.0028
+          }
+        },
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "label": "slice_6_pt0",
+        "P14_proj": [
+          1,
+          257282,
+          116785,
+          513533,
+          31033,
+          269964,
+          763054,
+          884467,
+          401932,
+          968254,
+          238180,
+          699858,
+          212409,
+          374214
+        ],
+        "jrank_25": 11,
+        "tan_dim_V0": 3,
+        "line_monomial_rank": 3,
+        "line_charts_unit": {
+          "c1_eq_1": true,
+          "c2_eq_1": true
+        },
+        "has_any_line_over_Fbar": false,
+        "conic_charts": {
+          "c1_eq_1": {
+            "nvars": 4,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.0032
+          },
+          "c2_eq_1": {
+            "nvars": 3,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.0028
+          }
+        },
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "label": "slice_8_pt0",
+        "P14_proj": [
+          1,
+          587646,
+          518402,
+          154655,
+          832731,
+          351307,
+          434649,
+          451852,
+          926563,
+          774499,
+          734601,
+          984595,
+          844827,
+          544362
+        ],
+        "jrank_25": 11,
+        "tan_dim_V0": 3,
+        "line_monomial_rank": 3,
+        "line_charts_unit": {
+          "c1_eq_1": true,
+          "c2_eq_1": true
+        },
+        "has_any_line_over_Fbar": false,
+        "conic_charts": {
+          "c1_eq_1": {
+            "nvars": 4,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.0032
+          },
+          "c2_eq_1": {
+            "nvars": 3,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.003
+          }
+        },
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "label": "slice_10_pt0",
+        "P14_proj": [
+          1,
+          540099,
+          177929,
+          421758,
+          204213,
+          837407,
+          921535,
+          765213,
+          726937,
+          709643,
+          188597,
+          747472,
+          953934,
+          232608
+        ],
+        "jrank_25": 11,
+        "tan_dim_V0": 3,
+        "line_monomial_rank": 3,
+        "line_charts_unit": {
+          "c1_eq_1": true,
+          "c2_eq_1": true
+        },
+        "has_any_line_over_Fbar": false,
+        "conic_charts": {
+          "c1_eq_1": {
+            "nvars": 4,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.0032
+          },
+          "c2_eq_1": {
+            "nvars": 3,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.0031
+          }
+        },
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "label": "slice_11_pt0",
+        "P14_proj": [
+          1,
+          248802,
+          951190,
+          563764,
+          964864,
+          256897,
+          772334,
+          486453,
+          610511,
+          538751,
+          722076,
+          942986,
+          838811,
+          234810
+        ],
+        "jrank_25": 11,
+        "tan_dim_V0": 3,
+        "line_monomial_rank": 3,
+        "line_charts_unit": {
+          "c1_eq_1": true,
+          "c2_eq_1": true
+        },
+        "has_any_line_over_Fbar": false,
+        "conic_charts": {
+          "c1_eq_1": {
+            "nvars": 4,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.0036
+          },
+          "c2_eq_1": {
+            "nvars": 3,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.0032
+          }
+        },
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "label": "slice_13_pt0",
+        "P14_proj": [
+          1,
+          968440,
+          395727,
+          522214,
+          911798,
+          816311,
+          893763,
+          222679,
+          351164,
+          932630,
+          171364,
+          845054,
+          192492,
+          457716
+        ],
+        "jrank_25": 11,
+        "tan_dim_V0": 3,
+        "line_monomial_rank": 3,
+        "line_charts_unit": {
+          "c1_eq_1": true,
+          "c2_eq_1": true
+        },
+        "has_any_line_over_Fbar": false,
+        "conic_charts": {
+          "c1_eq_1": {
+            "nvars": 4,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.004
+          },
+          "c2_eq_1": {
+            "nvars": 3,
+            "unit_ideal": true,
+            "leads": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "time_s": 0.0035
+          }
+        },
+        "has_any_conic_over_Fbar": false
+      }
+    ],
+    "elapsed_s": 53.79
+  },
+  "verdict": {
+    "p_a_C56": 61,
+    "C56_smooth_over_Fbar_both_primes": true,
+    "lines_on_W80_through_smooth_d25_pts": false,
+    "conics_on_W80_through_smooth_d25_pts": false
+  },
+  "total_elapsed_s": 236.4
+}

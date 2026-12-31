@@ -1,0 +1,113 @@
+{
+  "so4_obstruction": {
+    "charpoly_identity_verified": true,
+    "all_5_4x4_minors_equal_pf_k4_sq": true,
+    "c4_equals_5_pf_k4_sq": true,
+    "cayley_trace_identity_checked_samples": 25,
+    "obstruction_statement": "For Q=(I-K)(I+K)^{-1} in SO(1_5^perp, Q), Tr(Q)=1 + 4*(1 - 5*Pf(K4)^2)/(1 + c2 + 5*Pf(K4)^2), so Tr(Q)=1 <=> 5*Pf(K4)^2 = 1, impossible in Q. In the singular locus (-1 in spec(Q|_{1^perp})), det=+1 and Tr=0 force spectrum (+1,+1,-1,-1) on 1_5^perp, hence Q^2=I_5 => Q^T=Q => <=15 distinct entries."
+  },
+  "o4_minus_verified_count": 40,
+  "o4_minus_25_distinct_in_samples": 0,
+  "sample_pairs": [
+    {
+      "a": [
+        0,
+        0,
+        -4,
+        2,
+        2
+      ],
+      "b": [
+        -3,
+        -3,
+        2,
+        2,
+        2
+      ],
+      "norm_a_sq": 24,
+      "norm_b_sq": 30,
+      "s": 12,
+      "max_distinct_pm": 6
+    },
+    {
+      "a": [
+        0,
+        0,
+        -4,
+        2,
+        2
+      ],
+      "b": [
+        -3,
+        0,
+        1,
+        -2,
+        4
+      ],
+      "norm_a_sq": 24,
+      "norm_b_sq": 30,
+      "s": 12,
+      "max_distinct_pm": 17
+    },
+    {
+      "a": [
+        0,
+        0,
+        -4,
+        2,
+        2
+      ],
+      "b": [
+        -3,
+        0,
+        1,
+        4,
+        -2
+      ],
+      "norm_a_sq": 24,
+      "norm_b_sq": 30,
+      "s": 12,
+      "max_distinct_pm": 17
+    },
+    {
+      "a": [
+        0,
+        0,
+        -4,
+        2,
+        2
+      ],
+      "b": [
+        0,
+        -3,
+        1,
+        -2,
+        4
+      ],
+      "norm_a_sq": 24,
+      "norm_b_sq": 30,
+      "s": 12,
+      "max_distinct_pm": 17
+    },
+    {
+      "a": [
+        0,
+        0,
+        -4,
+        2,
+        2
+      ],
+      "b": [
+        0,
+        -3,
+        1,
+        4,
+        -2
+      ],
+      "norm_a_sq": 24,
+      "norm_b_sq": 30,
+      "s": 12,
+      "max_distinct_pm": 17
+    }
+  ]
+}

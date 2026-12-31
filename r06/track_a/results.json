@@ -1,0 +1,285 @@
+{
+  "track": "r06/track_a",
+  "mission_1_fano_lines_and_conics": {
+    "p": 1000003,
+    "num_vnondeg_points_tested": 9,
+    "vnondeg_summary": [
+      {
+        "label": "V5_14D_t0_pt8",
+        "distinct": 25,
+        "jrank_v0": 10,
+        "tan_dim": 4,
+        "tan_in_V5": false,
+        "line_monomial_rank": 6,
+        "has_any_line_over_Fbar": false,
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "label": "9plus5_t0_pt0",
+        "distinct": 25,
+        "jrank_v0": 10,
+        "tan_dim": 4,
+        "tan_in_V5": false,
+        "line_monomial_rank": 6,
+        "has_any_line_over_Fbar": false,
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "label": "9plus5_t1_pt1",
+        "distinct": 25,
+        "jrank_v0": 10,
+        "tan_dim": 4,
+        "tan_in_V5": false,
+        "line_monomial_rank": 6,
+        "has_any_line_over_Fbar": false,
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "label": "9plus5_t2_pt1",
+        "distinct": 25,
+        "jrank_v0": 10,
+        "tan_dim": 4,
+        "tan_in_V5": false,
+        "line_monomial_rank": 6,
+        "has_any_line_over_Fbar": false,
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "label": "9plus5_t4_pt0",
+        "distinct": 25,
+        "jrank_v0": 10,
+        "tan_dim": 4,
+        "tan_in_V5": false,
+        "line_monomial_rank": 6,
+        "has_any_line_over_Fbar": false,
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "label": "9plus5_t8_pt2",
+        "distinct": 25,
+        "jrank_v0": 10,
+        "tan_dim": 4,
+        "tan_in_V5": false,
+        "line_monomial_rank": 6,
+        "has_any_line_over_Fbar": false,
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "label": "9plus5_t12_pt1",
+        "distinct": 25,
+        "jrank_v0": 10,
+        "tan_dim": 4,
+        "tan_in_V5": false,
+        "line_monomial_rank": 6,
+        "has_any_line_over_Fbar": false,
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "label": "9plus5_t14_pt0",
+        "distinct": 25,
+        "jrank_v0": 10,
+        "tan_dim": 4,
+        "tan_in_V5": false,
+        "line_monomial_rank": 6,
+        "has_any_line_over_Fbar": false,
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "label": "9plus5_t20_pt0",
+        "distinct": 25,
+        "jrank_v0": 10,
+        "tan_dim": 4,
+        "tan_in_V5": false,
+        "line_monomial_rank": 6,
+        "has_any_line_over_Fbar": false,
+        "has_any_conic_over_Fbar": false
+      }
+    ],
+    "any_line_through_vnondeg_pts": false,
+    "any_conic_through_vnondeg_pts": false,
+    "special_points_D15_D12": [
+      {
+        "name": "D15",
+        "distinct_Q": 15,
+        "jrank_Q": 10,
+        "tan_dim_Q": 4,
+        "line_monomial_rank_Q": 5,
+        "line_deg3_macaulay_rank_Q": 10,
+        "has_any_line_over_Fbar": false,
+        "has_any_conic_over_Fbar": false
+      },
+      {
+        "name": "D12",
+        "distinct_Q": 12,
+        "jrank_Q": 10,
+        "tan_dim_Q": 4,
+        "line_monomial_rank_Q": 5,
+        "line_deg3_macaulay_rank_Q": 10,
+        "has_any_line_over_Fbar": false,
+        "has_any_conic_over_Fbar": false
+      }
+    ]
+  },
+  "mission_2_split68_and_p5_hunt": {
+    "dim_V0": 14,
+    "dim_V_centro": 6,
+    "dim_V_skew": 8,
+    "sublattice_index": 64,
+    "num_proj_g32_symmetries": 16,
+    "univ_ns_A_dim": 0,
+    "univ_ns_B_dim": 0,
+    "rank_drop_locus": {
+      "num_distinct_minors": 67,
+      "hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          0,
+          0,
+          -51,
+          152,
+          -181,
+          104,
+          -26,
+          0,
+          1
+        ],
+        "reduced_numerator": [
+          1,
+          4,
+          10,
+          20,
+          -16,
+          4,
+          1
+        ],
+        "affine_dim": 2,
+        "proj_dim": 1,
+        "degree": 24,
+        "hilbert_poly_at_0": -22,
+        "arith_genus_if_curve": 23
+      },
+      "rational_lines_8_orbits": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "L4_saturated_curve_max_dist": 7,
+      "conic_p3_g32_orbit_size": 1,
+      "md25_orbits_in_box7_checked": 49,
+      "any_dist25_on_rank_drop": false
+    },
+    "hunt_shells": [
+      {
+        "H": 4,
+        "min_H": 0,
+        "min_md": 25,
+        "p_f4": 1000003,
+        "time_s": 9.305,
+        "total_prim": 257544,
+        "canon_orbits": 59096,
+        "rank_drop": 37,
+        "md_rej": 1117,
+        "real_rej": 902,
+        "mac_rej": 56432,
+        "f4_ran": 608,
+        "candidates": 570,
+        "zero_dim": 551,
+        "pos_dim": 19,
+        "exact_Q_hits": 863,
+        "best_dist_Q": 8,
+        "best_pos_dist": 5,
+        "rank_drop_md25_count": 17
+      },
+      {
+        "H": 5,
+        "min_H": 5,
+        "min_md": 25,
+        "p_f4": 1000003,
+        "time_s": 20.86,
+        "total_prim": 619696,
+        "canon_orbits": 137033,
+        "rank_drop": 15,
+        "md_rej": 1031,
+        "real_rej": 1264,
+        "mac_rej": 134108,
+        "f4_ran": 615,
+        "candidates": 594,
+        "zero_dim": 583,
+        "pos_dim": 11,
+        "exact_Q_hits": 737,
+        "best_dist_Q": 8,
+        "best_pos_dist": 5,
+        "rank_drop_md25_count": 10
+      },
+      {
+        "H": 6,
+        "min_H": 6,
+        "min_md": 25,
+        "p_f4": 1000003,
+        "time_s": 48.578,
+        "total_prim": 1469528,
+        "canon_orbits": 319771,
+        "rank_drop": 21,
+        "md_rej": 1491,
+        "real_rej": 2221,
+        "mac_rej": 315319,
+        "f4_ran": 719,
+        "candidates": 658,
+        "zero_dim": 648,
+        "pos_dim": 10,
+        "exact_Q_hits": 751,
+        "best_dist_Q": 8,
+        "best_pos_dist": 5,
+        "rank_drop_md25_count": 7
+      },
+      {
+        "H": 7,
+        "min_H": 7,
+        "min_md": 25,
+        "p_f4": 1000003,
+        "time_s": 109.393,
+        "total_prim": 3281544,
+        "canon_orbits": 706151,
+        "rank_drop": 21,
+        "md_rej": 2111,
+        "real_rej": 4049,
+        "mac_rej": 698733,
+        "f4_ran": 1237,
+        "candidates": 1193,
+        "zero_dim": 1176,
+        "pos_dim": 17,
+        "exact_Q_hits": 1301,
+        "best_dist_Q": 8,
+        "best_pos_dist": 5,
+        "rank_drop_md25_count": 15
+      }
+    ],
+    "hunt_totals": {
+      "box": "[-7, 7]^6",
+      "time_s": 188.136,
+      "total_prim": 5628312,
+      "canon_orbits": 1222051,
+      "rank_drop": 94,
+      "md_rej": 5750,
+      "real_rej": 8436,
+      "mac_rej": 1204592,
+      "f4_ran": 3179,
+      "candidates": 3015,
+      "zero_dim": 2958,
+      "pos_dim": 57,
+      "exact_Q_hits": 3652,
+      "best_dist_Q": 8,
+      "best_pos_dist": 5
+    }
+  }
+}

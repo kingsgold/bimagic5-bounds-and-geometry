@@ -1,0 +1,287 @@
+{
+  "round": 7,
+  "track": "D",
+  "solver": "general_s2_fast_v8.cpp",
+  "compiler": "g++ -O3 -march=native -std=c++20",
+  "execution": "strictly single-threaded (1 CPU core)",
+  "self_test_s2_10": {
+    "tuples": 1,
+    "skels": 18,
+    "nodes": 18,
+    "solutions": 36,
+    "status": "PASS"
+  },
+  "parity_178002_181600": {
+    "v7": {
+      "s2_lo": 178002,
+      "s2_hi": 181600,
+      "b_lo": 377,
+      "b_hi": 381,
+      "n_s2": 1800,
+      "solutions": 0,
+      "skels": 110088130,
+      "nodes": 3,
+      "tuples": 23557670,
+      "time_sec": 133.493,
+      "log": "sweep_178002_181600.log"
+    },
+    "v8": {
+      "s2_lo": 178002,
+      "s2_hi": 181600,
+      "b_lo": 377,
+      "b_hi": 381,
+      "n_s2": 1800,
+      "solutions": 0,
+      "skels": 110088130,
+      "nodes": 3,
+      "tuples": 23557670,
+      "time_sec": 66.8409,
+      "log": "parity_178002_181600.log"
+    },
+    "exact_count_parity": true,
+    "speedup": 1.9972
+  },
+  "consecutive_sweep_181602_242600": {
+    "s2_start": 181602,
+    "s2_end": 242600,
+    "count_even_s2": 30500,
+    "total_tuples": 471257588,
+    "total_skels": 2333716574,
+    "total_nodes": 81,
+    "total_solutions": 0,
+    "total_time_sec": 1392.2259,
+    "chunks": [
+      {
+        "s2_lo": 181602,
+        "s2_hi": 187600,
+        "b_lo": 381,
+        "b_hi": 387,
+        "n_s2": 3000,
+        "solutions": 0,
+        "skels": 190367264,
+        "nodes": 14,
+        "tuples": 40314200,
+        "time_sec": 111.43,
+        "log": "sweep_181602_187600.log"
+      },
+      {
+        "s2_lo": 187602,
+        "s2_hi": 194400,
+        "b_lo": 387,
+        "b_hi": 394,
+        "n_s2": 3400,
+        "solutions": 0,
+        "skels": 225274154,
+        "nodes": 7,
+        "tuples": 47280166,
+        "time_sec": 133.702,
+        "log": "sweep_187602_194400.log"
+      },
+      {
+        "s2_lo": 194402,
+        "s2_hi": 201000,
+        "b_lo": 394,
+        "b_hi": 400,
+        "n_s2": 3300,
+        "solutions": 0,
+        "skels": 229397646,
+        "nodes": 11,
+        "tuples": 47507210,
+        "time_sec": 137.337,
+        "log": "sweep_194402_201000.log"
+      },
+      {
+        "s2_lo": 201002,
+        "s2_hi": 207400,
+        "b_lo": 400,
+        "b_hi": 407,
+        "n_s2": 3200,
+        "solutions": 0,
+        "skels": 232199730,
+        "nodes": 7,
+        "tuples": 47599827,
+        "time_sec": 139.913,
+        "log": "sweep_201002_207400.log"
+      },
+      {
+        "s2_lo": 207402,
+        "s2_hi": 213600,
+        "b_lo": 407,
+        "b_hi": 413,
+        "n_s2": 3100,
+        "solutions": 0,
+        "skels": 234713170,
+        "nodes": 5,
+        "tuples": 47527021,
+        "time_sec": 142.227,
+        "log": "sweep_207402_213600.log"
+      },
+      {
+        "s2_lo": 213602,
+        "s2_hi": 219600,
+        "b_lo": 413,
+        "b_hi": 419,
+        "n_s2": 3000,
+        "solutions": 0,
+        "skels": 236004034,
+        "nodes": 10,
+        "tuples": 47342280,
+        "time_sec": 142.535,
+        "log": "sweep_213602_219600.log"
+      },
+      {
+        "s2_lo": 219602,
+        "s2_hi": 225400,
+        "b_lo": 419,
+        "b_hi": 424,
+        "n_s2": 2900,
+        "solutions": 0,
+        "skels": 236304052,
+        "nodes": 7,
+        "tuples": 47017796,
+        "time_sec": 144.463,
+        "log": "sweep_219602_225400.log"
+      },
+      {
+        "s2_lo": 225402,
+        "s2_hi": 230800,
+        "b_lo": 424,
+        "b_hi": 429,
+        "n_s2": 2700,
+        "solutions": 0,
+        "skels": 227336286,
+        "nodes": 10,
+        "tuples": 44880493,
+        "time_sec": 132.819,
+        "log": "sweep_225402_230800.log"
+      },
+      {
+        "s2_lo": 230802,
+        "s2_hi": 236200,
+        "b_lo": 429,
+        "b_hi": 434,
+        "n_s2": 2700,
+        "solutions": 0,
+        "skels": 234099656,
+        "nodes": 4,
+        "tuples": 45948664,
+        "time_sec": 138.757,
+        "log": "sweep_230802_236200.log"
+      },
+      {
+        "s2_lo": 236202,
+        "s2_hi": 241600,
+        "b_lo": 434,
+        "b_hi": 439,
+        "n_s2": 2700,
+        "solutions": 0,
+        "skels": 242020470,
+        "nodes": 6,
+        "tuples": 47013731,
+        "time_sec": 140.946,
+        "log": "sweep_236202_241600.log"
+      },
+      {
+        "s2_lo": 241602,
+        "s2_hi": 242600,
+        "b_lo": 439,
+        "b_hi": 440,
+        "n_s2": 500,
+        "solutions": 0,
+        "skels": 46000112,
+        "nodes": 0,
+        "tuples": 8826200,
+        "time_sec": 28.0969,
+        "log": "sweep_241602_242600.log"
+      }
+    ]
+  },
+  "bounds": {
+    "min_s2_lower_bound": 242602,
+    "excluded_zero_sum_box": "[-226, 226]",
+    "min_max_abs_entry": 227,
+    "box_226_max_5s2": 1212968,
+    "threshold_5s2": 1213010,
+    "box_227_max_5s2": 1224005
+  },
+  "top200_rich_250k_500k": {
+    "sieve_time_sec": 0.0291732,
+    "s2_range_searched": [
+      250002,
+      500000
+    ],
+    "top_pred_s2": {
+      "rank": 1,
+      "s2": 498674,
+      "r_a4": 8582400,
+      "pred_tuples": 71520
+    },
+    "rank_200_pred_s2": {
+      "rank": 200,
+      "s2": 468886,
+      "r_a4": 7672320,
+      "pred_tuples": 63936
+    },
+    "part1": {
+      "slice_start": 0,
+      "slice_end": 100,
+      "count": 100,
+      "s2_min": 458546,
+      "s2_max": 499994,
+      "solutions": 0,
+      "skels": 201821308,
+      "nodes": 0,
+      "tuples": 6682226,
+      "time_sec": 85.8666,
+      "log": "top200_part1.log"
+    },
+    "part2": {
+      "slice_start": 100,
+      "slice_end": 200,
+      "count": 100,
+      "s2_min": 448514,
+      "s2_max": 499286,
+      "solutions": 0,
+      "skels": 153002316,
+      "nodes": 1,
+      "tuples": 6443651,
+      "time_sec": 80.1639,
+      "log": "top200_part2.log"
+    },
+    "total_targets": 200,
+    "total_tuples": 13125877,
+    "total_skels": 354823624,
+    "total_nodes": 1,
+    "total_solutions": 0,
+    "total_time_sec": 166.0305,
+    "nonzero_node_targets": [
+      {
+        "s2": 473506,
+        "B": 615,
+        "tuples": 64454,
+        "skels": 1287732,
+        "nodes": 1,
+        "sols": 0,
+        "time_sec": 0.587395
+      }
+    ],
+    "richest_exact_target": {
+      "s2": 498674,
+      "B": 631,
+      "tuples": 71248,
+      "skels": 1833696,
+      "nodes": 0,
+      "sols": 0,
+      "time_sec": 0.828449
+    },
+    "slowest_target": {
+      "s2": 487894,
+      "B": 624,
+      "tuples": 65376,
+      "skels": 2424080,
+      "nodes": 0,
+      "sols": 0,
+      "time_sec": 1.17574
+    }
+  }
+}

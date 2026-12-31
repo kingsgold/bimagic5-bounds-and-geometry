@@ -1,0 +1,236 @@
+[
+  {
+    "label": "inv_5_minus",
+    "p": 1000003,
+    "complete": true,
+    "G_size": 22,
+    "min_leads": 22,
+    "max_lead_deg": 6,
+    "time_sec": 0.00790703,
+    "hilbert": {
+      "numerator_full": [
+        1,
+        0,
+        -5,
+        0,
+        10,
+        0,
+        -10,
+        0,
+        5,
+        0,
+        -1
+      ],
+      "reduced_numerator": [
+        1,
+        5,
+        10,
+        10,
+        5,
+        1
+      ],
+      "affine_dim": 2,
+      "proj_dim": 1,
+      "degree": 32,
+      "hilbert_poly_at_0": -48,
+      "arith_genus_if_curve": 49
+    }
+  },
+  {
+    "label": "V_skew",
+    "p": 1000003,
+    "complete": true,
+    "G_size": 42,
+    "min_leads": 42,
+    "max_lead_deg": 8,
+    "time_sec": 0.251979,
+    "hilbert": {
+      "numerator_full": [
+        1,
+        0,
+        -6,
+        0,
+        15,
+        0,
+        -20,
+        0,
+        15,
+        0,
+        -6,
+        0,
+        1
+      ],
+      "reduced_numerator": [
+        1,
+        6,
+        15,
+        20,
+        15,
+        6,
+        1
+      ],
+      "affine_dim": 2,
+      "proj_dim": 1,
+      "degree": 64,
+      "hilbert_poly_at_0": -128,
+      "arith_genus_if_curve": 129
+    }
+  },
+  {
+    "label": "inv_4_minus",
+    "p": 1000003,
+    "complete": true,
+    "G_size": 42,
+    "min_leads": 42,
+    "max_lead_deg": 8,
+    "time_sec": 0.263912,
+    "hilbert": {
+      "numerator_full": [
+        1,
+        0,
+        -6,
+        0,
+        15,
+        0,
+        -20,
+        0,
+        15,
+        0,
+        -6,
+        0,
+        1
+      ],
+      "reduced_numerator": [
+        1,
+        6,
+        15,
+        20,
+        15,
+        6,
+        1
+      ],
+      "affine_dim": 2,
+      "proj_dim": 1,
+      "degree": 64,
+      "hilbert_poly_at_0": -128,
+      "arith_genus_if_curve": 129
+    }
+  },
+  {
+    "label": "inv_5_minus",
+    "p": 1000033,
+    "complete": true,
+    "G_size": 22,
+    "min_leads": 22,
+    "max_lead_deg": 6,
+    "time_sec": 0.0110004,
+    "hilbert": {
+      "numerator_full": [
+        1,
+        0,
+        -5,
+        0,
+        10,
+        0,
+        -10,
+        0,
+        5,
+        0,
+        -1
+      ],
+      "reduced_numerator": [
+        1,
+        5,
+        10,
+        10,
+        5,
+        1
+      ],
+      "affine_dim": 2,
+      "proj_dim": 1,
+      "degree": 32,
+      "hilbert_poly_at_0": -48,
+      "arith_genus_if_curve": 49
+    }
+  },
+  {
+    "label": "V_skew",
+    "p": 1000033,
+    "complete": true,
+    "G_size": 42,
+    "min_leads": 42,
+    "max_lead_deg": 8,
+    "time_sec": 0.243658,
+    "hilbert": {
+      "numerator_full": [
+        1,
+        0,
+        -6,
+        0,
+        15,
+        0,
+        -20,
+        0,
+        15,
+        0,
+        -6,
+        0,
+        1
+      ],
+      "reduced_numerator": [
+        1,
+        6,
+        15,
+        20,
+        15,
+        6,
+        1
+      ],
+      "affine_dim": 2,
+      "proj_dim": 1,
+      "degree": 64,
+      "hilbert_poly_at_0": -128,
+      "arith_genus_if_curve": 129
+    }
+  },
+  {
+    "label": "inv_4_minus",
+    "p": 1000033,
+    "complete": true,
+    "G_size": 42,
+    "min_leads": 42,
+    "max_lead_deg": 8,
+    "time_sec": 0.282876,
+    "hilbert": {
+      "numerator_full": [
+        1,
+        0,
+        -6,
+        0,
+        15,
+        0,
+        -20,
+        0,
+        15,
+        0,
+        -6,
+        0,
+        1
+      ],
+      "reduced_numerator": [
+        1,
+        6,
+        15,
+        20,
+        15,
+        6,
+        1
+      ],
+      "affine_dim": 2,
+      "proj_dim": 1,
+      "degree": 64,
+      "hilbert_poly_at_0": -128,
+      "arith_genus_if_curve": 129
+    }
+  }
+]

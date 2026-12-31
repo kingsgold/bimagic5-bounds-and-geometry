@@ -1,0 +1,1283 @@
+{
+  "primes": {
+    "1000003": {
+      "O_perp_total": {
+        "codim3_empty": true,
+        "proj_dim": 2,
+        "degree": 160,
+        "ddf": [
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            33,
+            1
+          ]
+        ]
+      },
+      "tr_XtX_zero_slice": {
+        "n_gb": 1,
+        "empty": true
+      },
+      "slices": [
+        {
+          "slice": 0,
+          "O_plus": {
+            "deg": 80,
+            "ddf": [
+              [
+                2,
+                3
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                12,
+                1
+              ],
+              [
+                14,
+                1
+              ]
+            ]
+          },
+          "O_minus_raw": {
+            "deg": 80,
+            "ddf": [
+              [
+                1,
+                8
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                54,
+                1
+              ]
+            ]
+          },
+          "O_plus_32": {
+            "deg": 32,
+            "ddf": [
+              [
+                2,
+                2
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                12,
+                1
+              ]
+            ]
+          },
+          "O_plus_48": {
+            "deg": 48,
+            "ddf": [
+              [
+                2,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                14,
+                1
+              ]
+            ]
+          },
+          "O_plus_32_cap_48_codim2_empty": true,
+          "W80_in_P13": {
+            "deg": 56,
+            "ddf": [
+              [
+                1,
+                2
+              ],
+              [
+                54,
+                1
+              ]
+            ],
+            "deg1_points": [
+              {
+                "dist": 25,
+                "in_latin": [],
+                "in_upi_count": 0
+              },
+              {
+                "dist": 25,
+                "in_latin": [],
+                "in_upi_count": 0
+              }
+            ]
+          }
+        },
+        {
+          "slice": 1,
+          "O_plus": null,
+          "O_minus_raw": null,
+          "O_plus_32": {
+            "deg": 32,
+            "ddf": [
+              [
+                8,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                14,
+                1
+              ]
+            ]
+          },
+          "O_plus_48": {
+            "deg": 48,
+            "ddf": [
+              [
+                2,
+                2
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                12,
+                1
+              ],
+              [
+                16,
+                1
+              ]
+            ]
+          },
+          "O_plus_32_cap_48_codim2_empty": true,
+          "W80_in_P13": {
+            "deg": 56,
+            "ddf": [
+              [
+                4,
+                1
+              ],
+              [
+                18,
+                1
+              ],
+              [
+                34,
+                1
+              ]
+            ],
+            "deg1_points": []
+          }
+        }
+      ],
+      "common_ss_O_plus": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        76,
+        78
+      ],
+      "common_ss_O_plus_32": [
+        8,
+        10,
+        14,
+        18,
+        22,
+        24
+      ],
+      "common_ss_O_plus_48": [
+        2,
+        4,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        44,
+        46
+      ],
+      "common_ss_W80": []
+    },
+    "1000033": {
+      "O_perp_total": {
+        "codim3_empty": true,
+        "proj_dim": 2,
+        "degree": 160,
+        "ddf": [
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            30,
+            1
+          ],
+          [
+            36,
+            1
+          ]
+        ]
+      },
+      "tr_XtX_zero_slice": {
+        "n_gb": 1,
+        "empty": true
+      },
+      "slices": [
+        {
+          "slice": 0,
+          "O_plus": {
+            "deg": 80,
+            "ddf": [
+              [
+                2,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                12,
+                1
+              ],
+              [
+                16,
+                2
+              ],
+              [
+                24,
+                1
+              ]
+            ]
+          },
+          "O_minus_raw": {
+            "deg": 80,
+            "ddf": [
+              [
+                1,
+                8
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                11,
+                1
+              ],
+              [
+                19,
+                1
+              ]
+            ]
+          },
+          "O_plus_32": {
+            "deg": 32,
+            "ddf": [
+              [
+                16,
+                2
+              ]
+            ]
+          },
+          "O_plus_48": {
+            "deg": 48,
+            "ddf": [
+              [
+                2,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                12,
+                1
+              ],
+              [
+                24,
+                1
+              ]
+            ]
+          },
+          "O_plus_32_cap_48_codim2_empty": true,
+          "W80_in_P13": {
+            "deg": 56,
+            "ddf": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                11,
+                1
+              ],
+              [
+                19,
+                1
+              ]
+            ],
+            "deg1_points": [
+              {
+                "dist": 25,
+                "in_latin": [],
+                "in_upi_count": 0
+              }
+            ]
+          }
+        },
+        {
+          "slice": 1,
+          "O_plus": null,
+          "O_minus_raw": null,
+          "O_plus_32": {
+            "deg": 32,
+            "ddf": [
+              [
+                2,
+                2
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                24,
+                1
+              ]
+            ]
+          },
+          "O_plus_48": {
+            "deg": 48,
+            "ddf": [
+              [
+                2,
+                2
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                30,
+                1
+              ]
+            ]
+          },
+          "O_plus_32_cap_48_codim2_empty": true,
+          "W80_in_P13": {
+            "deg": 56,
+            "ddf": [
+              [
+                1,
+                1
+              ],
+              [
+                55,
+                1
+              ]
+            ],
+            "deg1_points": [
+              {
+                "dist": 25,
+                "in_latin": [],
+                "in_upi_count": 0
+              }
+            ]
+          }
+        }
+      ],
+      "common_ss_O_plus": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        76,
+        78
+      ],
+      "common_ss_O_plus_32": [],
+      "common_ss_O_plus_48": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46
+      ],
+      "common_ss_W80": [
+        1,
+        55
+      ]
+    }
+  },
+  "oplus_1000039_witnesses": {
+    "O_plus_32": {
+      "deg": 32,
+      "ddf": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          14,
+          1
+        ]
+      ],
+      "deg1_pts": [
+        {
+          "dist": 25,
+          "is_sym": false,
+          "in_latin": [],
+          "in_upi_count": 0
+        },
+        {
+          "dist": 25,
+          "is_sym": false,
+          "in_latin": [],
+          "in_upi_count": 0
+        }
+      ]
+    },
+    "O_plus_48": {
+      "deg": 48,
+      "ddf": [
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          18,
+          1
+        ]
+      ],
+      "deg1_pts": [
+        {
+          "dist": 25,
+          "is_sym": false,
+          "in_latin": [],
+          "in_upi_count": 0
+        },
+        {
+          "dist": 25,
+          "is_sym": false,
+          "in_latin": [],
+          "in_upi_count": 0
+        },
+        {
+          "dist": 25,
+          "is_sym": false,
+          "in_latin": [],
+          "in_upi_count": 0
+        },
+        {
+          "dist": 25,
+          "is_sym": false,
+          "in_latin": [],
+          "in_upi_count": 0
+        },
+        {
+          "dist": 25,
+          "is_sym": false,
+          "in_latin": [],
+          "in_upi_count": 0
+        }
+      ]
+    }
+  },
+  "latin_decomposition": {
+    "1000003": {
+      "Latin_0": {
+        "O_plus": [
+          0,
+          1
+        ],
+        "O_minus": [
+          0,
+          4
+        ]
+      },
+      "Latin_1": {
+        "O_plus": [
+          0,
+          1
+        ],
+        "O_minus": [
+          0,
+          4
+        ]
+      },
+      "Latin_2": {
+        "O_plus": [
+          1,
+          8
+        ],
+        "O_minus": [
+          2,
+          2
+        ]
+      },
+      "Latin_3": {
+        "O_plus": [
+          0,
+          1
+        ],
+        "O_minus": [
+          0,
+          4
+        ]
+      },
+      "Latin_4": {
+        "O_plus": [
+          1,
+          8
+        ],
+        "O_minus": [
+          2,
+          2
+        ]
+      },
+      "Latin_5": {
+        "O_plus": [
+          1,
+          8
+        ],
+        "O_minus": [
+          2,
+          2
+        ]
+      },
+      "Latin_6": {
+        "O_plus": [
+          0,
+          1
+        ],
+        "O_minus": [
+          0,
+          4
+        ]
+      },
+      "Latin_7": {
+        "O_plus": [
+          1,
+          8
+        ],
+        "O_minus": [
+          2,
+          2
+        ]
+      },
+      "U_44": {
+        "O_plus": [
+          1,
+          64
+        ],
+        "O_minus": [
+          2,
+          12
+        ]
+      },
+      "U_75": {
+        "O_plus": [
+          1,
+          64
+        ],
+        "O_minus": [
+          2,
+          12
+        ]
+      }
+    },
+    "1000033": {
+      "Latin_0": {
+        "O_plus": [
+          0,
+          1
+        ],
+        "O_minus": [
+          0,
+          4
+        ]
+      },
+      "Latin_1": {
+        "O_plus": [
+          0,
+          1
+        ],
+        "O_minus": [
+          0,
+          4
+        ]
+      },
+      "Latin_2": {
+        "O_plus": [
+          1,
+          8
+        ],
+        "O_minus": [
+          2,
+          2
+        ]
+      },
+      "Latin_3": {
+        "O_plus": [
+          0,
+          1
+        ],
+        "O_minus": [
+          0,
+          4
+        ]
+      },
+      "Latin_4": {
+        "O_plus": [
+          1,
+          8
+        ],
+        "O_minus": [
+          2,
+          2
+        ]
+      },
+      "Latin_5": {
+        "O_plus": [
+          1,
+          8
+        ],
+        "O_minus": [
+          2,
+          2
+        ]
+      },
+      "Latin_6": {
+        "O_plus": [
+          0,
+          1
+        ],
+        "O_minus": [
+          0,
+          4
+        ]
+      },
+      "Latin_7": {
+        "O_plus": [
+          1,
+          8
+        ],
+        "O_minus": [
+          2,
+          2
+        ]
+      },
+      "U_44": {
+        "O_plus": [
+          1,
+          64
+        ],
+        "O_minus": [
+          2,
+          12
+        ]
+      },
+      "U_75": {
+        "O_plus": [
+          1,
+          64
+        ],
+        "O_minus": [
+          2,
+          12
+        ]
+      }
+    }
+  },
+  "upi_2d_scan_p1000003": {
+    "total_s5": 120,
+    "dim_ge_2": [
+      {
+        "idx": 10,
+        "pi": [
+          0,
+          2,
+          4,
+          1,
+          3
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      },
+      {
+        "idx": 13,
+        "pi": [
+          0,
+          3,
+          1,
+          4,
+          2
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      },
+      {
+        "idx": 17,
+        "pi": [
+          0,
+          3,
+          4,
+          2,
+          1
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      },
+      {
+        "idx": 22,
+        "pi": [
+          0,
+          4,
+          3,
+          1,
+          2
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      },
+      {
+        "idx": 35,
+        "pi": [
+          1,
+          2,
+          4,
+          3,
+          0
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      },
+      {
+        "idx": 36,
+        "pi": [
+          1,
+          3,
+          0,
+          2,
+          4
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      },
+      {
+        "idx": 44,
+        "pi": [
+          1,
+          4,
+          2,
+          0,
+          3
+        ],
+        "nvars": 9,
+        "proj_dim": 2,
+        "deg": 12
+      },
+      {
+        "idx": 50,
+        "pi": [
+          2,
+          0,
+          3,
+          1,
+          4
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      },
+      {
+        "idx": 57,
+        "pi": [
+          2,
+          1,
+          3,
+          4,
+          0
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      },
+      {
+        "idx": 62,
+        "pi": [
+          2,
+          3,
+          1,
+          0,
+          4
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      },
+      {
+        "idx": 69,
+        "pi": [
+          2,
+          4,
+          1,
+          3,
+          0
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      },
+      {
+        "idx": 75,
+        "pi": [
+          3,
+          0,
+          2,
+          4,
+          1
+        ],
+        "nvars": 9,
+        "proj_dim": 2,
+        "deg": 12
+      },
+      {
+        "idx": 83,
+        "pi": [
+          3,
+          1,
+          4,
+          2,
+          0
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      },
+      {
+        "idx": 84,
+        "pi": [
+          3,
+          2,
+          0,
+          1,
+          4
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      },
+      {
+        "idx": 97,
+        "pi": [
+          4,
+          0,
+          1,
+          3,
+          2
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      },
+      {
+        "idx": 102,
+        "pi": [
+          4,
+          1,
+          0,
+          2,
+          3
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      },
+      {
+        "idx": 106,
+        "pi": [
+          4,
+          1,
+          3,
+          0,
+          2
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      },
+      {
+        "idx": 109,
+        "pi": [
+          4,
+          2,
+          0,
+          3,
+          1
+        ],
+        "nvars": 8,
+        "proj_dim": 2,
+        "deg": 2
+      }
+    ]
+  },
+  "global_common_subset_sums": {
+    "O_plus_deg80": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78
+    ],
+    "O_plus_32": [],
+    "O_plus_48": [],
+    "W80_deg56": []
+  },
+  "degree_equations": {
+    "O_perp_cap_V5_total": 160,
+    "O_plus_total": 80,
+    "O_minus_total": 80,
+    "O_plus_decomp": {
+      "O_plus_32": 32,
+      "O_plus_48": 48,
+      "sum": 80
+    },
+    "O_minus_decomp": {
+      "Latin_2_4_5_7": 8,
+      "strict_U44_U75": 16,
+      "W80_in_P13": 56,
+      "sum": 80
+    },
+    "check_160": "160 = 80 (O+) + 80 (O-) = (32 + 48) + (8 + 16 + 56)",
+    "check_136": "136 = 80 (O+_nondeg = 32 + 48) + 56 (W_80 in P^13)"
+  },
+  "lower_dim_normal_outside_operp": {
+    "V_skew_cap_V5_in_N5": {
+      "empty": false,
+      "affine_dim": 1,
+      "proj_dim": 0,
+      "degree": 12,
+      "hilbert_poly_coeffs_str": [],
+      "n_gb": 26
+    },
+    "V_skew_cap_V5_in_Operp": {
+      "empty": false,
+      "affine_dim": 1,
+      "proj_dim": 0,
+      "degree": 8,
+      "hilbert_poly_coeffs_str": [],
+      "n_gb": 18
+    },
+    "isolated_real_dist25_outside_Vsym_U_Operp": {
+      "jacobian_rank_in_A14": 13,
+      "proj_dim": 0,
+      "dist": 25,
+      "sym_err": 2.153913882958276,
+      "polished_max_residual": "1.000e-119",
+      "lll_exact_alg_deg_le_12": 9
+    },
+    "rational_normal_square_claim": {
+      "holds_on_2d_locus_N5_top_dim": true,
+      "reason_on_2d_locus": "N_5^(2) (deg 180) = V_sym(20) + O+(80) + O-(80). Over Q, V_sym has dist<=15, O+ has no non-symmetric Q-points (det(X|_{1_5^perp})>0 obstruction, dist<=15), and O- \\ W_80 = Latin_{2,4,5,7}(8) U strict_U_{44,75}(16) all have dist<=15. Hence any dist=25 rational point on N_5^(2) must lie on W_80.",
+      "full_N5_caveat": "N_5 \\ (V_sym U O_perp) is NON-EMPTY in dimension 0 and 1 over C and R: contains V_skew points (deg 4 outside O_perp), non-O_perp U_pi curves, and isolated proj_dim=0 real dist=25 algebraic points of degree 9 (irrational; polished to 1e-119, exact LLL minimal poly at deg=9). Thus containment on W_80 is proved for the 2-dimensional locus N_5^(2), while eliminating isolated 0D/1D Q-points outside N_5^(2) requires separate arithmetic elimination."
+    }
+  },
+  "elapsed_sec": 174.24
+}

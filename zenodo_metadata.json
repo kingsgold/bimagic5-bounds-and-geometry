@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "Certified Lower Bounds, p-Adic Obstructions, and Algebraic/Real Geometry of 5x5 Bimagic Squares",
+    "upload_type": "software",
+    "publication_date": "2026-12-31",
+    "creators": [
+      {
+        "name": "Li, Zining",
+        "affiliation": "Independent Researcher"
+      }
+    ],
+    "description": "13 audited computational and algebraic rounds (r01-r13) giving certified exhaustive lower bounds, a 5-adic obstruction, real/algebraic geometry theorems on V_5, and the 22/24 near-miss witness for 5x5 bimagic squares. Global existence vs impossibility remains open.",
+    "access_right": "open",
+    "license": "mit-license",
+    "keywords": [
+      "bimagic squares",
+      "lower bounds",
+      "p-adic obstruction",
+      "computational algebra"
+    ],
+    "version": "1.0.0",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/kingsgold/bimagic5-bounds-and-geometry",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      }
+    ]
+  }
+}

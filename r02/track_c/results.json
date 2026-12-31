@@ -1,0 +1,205 @@
+{
+  "track": "r02/track_c",
+  "status": "no_23_or_24_found",
+  "best_matches_overall": 22,
+  "exact_3fold_semi_harvest": {
+    "N_max": 2000000,
+    "S2_max": 4000000,
+    "elapsed_sec": 133.113,
+    "n_with_ge2_reps": 224797,
+    "semi_total_sym_broken": 425,
+    "semi_prim_sym_broken": 120,
+    "semi_inv5_dim7_prim": 0,
+    "hits_24_count": 0,
+    "hits_23_count": 0,
+    "hits_23_41_count": 0,
+    "prim_grids_with_22_221": 120,
+    "best_22_gap": 136,
+    "best_rel_gap_entry": {
+      "N": 915305,
+      "S2": 1830610,
+      "gap": 29402,
+      "rel_gap": 0.016061312895701434
+    }
+  },
+  "exact_nonsymmetric_semi_all": {
+    "S2_max": 3850,
+    "elapsed_sec": 96.6533,
+    "raw_sols": 52,
+    "unique_canon": 23,
+    "asym_count": 22,
+    "hits_24_count": 0,
+    "hits_23_count": 0,
+    "best_22_gap": 136
+  },
+  "general_16d_sa": {
+    "elapsed_sec": 60.0001,
+    "restarts": 1627,
+    "total_steps": 146491632,
+    "raw_semi_hits": 443,
+    "unique_semi_hits": 86,
+    "asym_semi_hits": 45,
+    "best_matches": 22,
+    "best_22_s2_gap": 136
+  },
+  "v0_14d_repair": {
+    "elapsed_sec": 60.0014,
+    "seeds_count": 126,
+    "basin_rounds": 1279,
+    "total_evals": 103020256,
+    "hits_24_count": 0,
+    "hits_23_count": 0,
+    "best_total_matches": 22,
+    "best_22_dgap": 136
+  },
+  "verified_best_grids": {
+    "best_22_n545_gap136": [
+      [
+        -20,
+        -13,
+        4,
+        8,
+        21
+      ],
+      [
+        13,
+        20,
+        -4,
+        -21,
+        -8
+      ],
+      [
+        -16,
+        16,
+        0,
+        17,
+        -17
+      ],
+      [
+        12,
+        -11,
+        23,
+        -14,
+        -10
+      ],
+      [
+        11,
+        -12,
+        -23,
+        10,
+        14
+      ]
+    ],
+    "best_22_asym_s1666": [
+      [
+        -27,
+        -16,
+        19,
+        8,
+        16
+      ],
+      [
+        -14,
+        35,
+        -15,
+        -2,
+        -4
+      ],
+      [
+        14,
+        0,
+        -26,
+        -13,
+        25
+      ],
+      [
+        4,
+        -11,
+        2,
+        30,
+        -25
+      ],
+      [
+        23,
+        -8,
+        20,
+        -23,
+        -12
+      ]
+    ],
+    "best_22_asym_s3820": [
+      [
+        -20,
+        11,
+        -43,
+        33,
+        19
+      ],
+      [
+        -11,
+        49,
+        9,
+        -31,
+        -16
+      ],
+      [
+        23,
+        -23,
+        -4,
+        -35,
+        39
+      ],
+      [
+        -33,
+        -25,
+        43,
+        16,
+        -1
+      ],
+      [
+        41,
+        -12,
+        -5,
+        17,
+        -41
+      ]
+    ],
+    "best_22_n915305_rel": [
+      [
+        -732,
+        -665,
+        544,
+        116,
+        737
+      ],
+      [
+        665,
+        732,
+        -544,
+        -737,
+        -116
+      ],
+      [
+        -676,
+        676,
+        0,
+        677,
+        -677
+      ],
+      [
+        127,
+        -616,
+        -787,
+        610,
+        666
+      ],
+      [
+        616,
+        -127,
+        787,
+        -666,
+        -610
+      ]
+    ]
+  }
+}

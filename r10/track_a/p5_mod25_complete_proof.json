@@ -1,0 +1,465 @@
+{
+  "task": "100% Gap-Free Closure of S2 == {10, 15} (mod 25) over Z_5 / Q_5",
+  "algebraic_theorems": {
+    "latin_checks": [
+      {
+        "latin_idx": 0,
+        "dim_Q": 4,
+        "dim_F5": 4,
+        "z5_saturated": true
+      },
+      {
+        "latin_idx": 1,
+        "dim_Q": 4,
+        "dim_F5": 4,
+        "z5_saturated": true
+      },
+      {
+        "latin_idx": 2,
+        "dim_Q": 4,
+        "dim_F5": 4,
+        "z5_saturated": true
+      },
+      {
+        "latin_idx": 3,
+        "dim_Q": 4,
+        "dim_F5": 4,
+        "z5_saturated": true
+      },
+      {
+        "latin_idx": 4,
+        "dim_Q": 4,
+        "dim_F5": 4,
+        "z5_saturated": true
+      },
+      {
+        "latin_idx": 5,
+        "dim_Q": 4,
+        "dim_F5": 4,
+        "z5_saturated": true
+      },
+      {
+        "latin_idx": 6,
+        "dim_Q": 4,
+        "dim_F5": 4,
+        "z5_saturated": true
+      },
+      {
+        "latin_idx": 7,
+        "dim_Q": 4,
+        "dim_F5": 4,
+        "z5_saturated": true
+      }
+    ],
+    "upi_checks": {
+      "44": {
+        "pi": [
+          1,
+          4,
+          2,
+          0,
+          3
+        ],
+        "dim_Q": 9,
+        "dim_F5": 9,
+        "z5_saturated_basis": true,
+        "q_idx": [
+          0,
+          1,
+          2,
+          5,
+          8
+        ],
+        "quad_rank_mod5": 5,
+        "all10_rank_mod5": 5
+      },
+      "75": {
+        "pi": [
+          3,
+          0,
+          2,
+          4,
+          1
+        ],
+        "dim_Q": 9,
+        "dim_F5": 9,
+        "z5_saturated_basis": true,
+        "q_idx": [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        "quad_rank_mod5": 5,
+        "all10_rank_mod5": 5
+      }
+    },
+    "L0_check": {
+      "L0": [
+        0,
+        1,
+        -1,
+        -1,
+        0,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "S2_L0": 10,
+      "S2_mod25": 10,
+      "snf_mod_5pow5": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        5
+      ]
+    },
+    "latin_mod5_S2_zero_sing_audit": {
+      "Latin_0": {
+        "S2_0_mod5": 124,
+        "rk5_lt10": 4,
+        "in_U44_U75": 4,
+        "outside": 0
+      },
+      "Latin_1": {
+        "S2_0_mod5": 124,
+        "rk5_lt10": 4,
+        "in_U44_U75": 4,
+        "outside": 0
+      },
+      "Latin_2": {
+        "S2_0_mod5": 124,
+        "rk5_lt10": 124,
+        "in_U44_U75": 124,
+        "outside": 0
+      },
+      "Latin_3": {
+        "S2_0_mod5": 124,
+        "rk5_lt10": 4,
+        "in_U44_U75": 4,
+        "outside": 0
+      },
+      "Latin_4": {
+        "S2_0_mod5": 124,
+        "rk5_lt10": 124,
+        "in_U44_U75": 124,
+        "outside": 0
+      },
+      "Latin_5": {
+        "S2_0_mod5": 124,
+        "rk5_lt10": 124,
+        "in_U44_U75": 124,
+        "outside": 0
+      },
+      "Latin_6": {
+        "S2_0_mod5": 124,
+        "rk5_lt10": 4,
+        "in_U44_U75": 4,
+        "outside": 0
+      },
+      "Latin_7": {
+        "S2_0_mod5": 124,
+        "rk5_lt10": 124,
+        "in_U44_U75": 124,
+        "outside": 0
+      }
+    },
+    "hensel_contraction_theorem": "Over Z_5: (1) If u_k in Latin_i(Z/5^k Z) and SNF(J_V5(u_k)) has e_max <= k-1, then lifting u_k to u_tilde in Latin_i(Z_5) satisfies f(u_tilde)=0 and ker_Z5 J(u_tilde) = Latin_i(Z_5); by maximal-m valuation descent on f(u_tilde + 5^m y) = 0, m - e_r >= 1 forces y mod 5 in Latin_i(F_5), so V_5(Z_5) cap (u_k + 5^k Z_5^14) = Latin_i(Z_5) cap (u_k + 5^k Z_5^14). (2) Similarly for U_pi (pi in {44, 75}), when e_max(J_V5) <= k-1, e'_max(J_Upi) <= k-1, and U'_r g(u_k) == 0 mod 5^{k + e'_r}, induction lifts u_k to u_tilde in (U_pi cap V_5)(Z_5) because row-elimination shift is O(5^{2k+1}) == 0 mod 5^{k+1+e'_r}, and since iota(ker J_Upi) = ker J_V5, V_5(Z_5) cap (u_k + 5^k Z_5^14) = (U_pi cap V_5)(Z_5) cap (u_k + 5^k Z_5^14)."
+  },
+  "exhaustive_counts": {
+    "base_f5": {
+      "nz": 2404,
+      "orbs": 70,
+      "j0": 2,
+      "lat_sm": 9,
+      "rem": 59
+    },
+    "base_mod25_orbs": 57540,
+    "base_cons625": {
+      "both0": 60,
+      "rk9": 2500,
+      "rk78": 1760
+    },
+    "base_both0_cons3125": 0,
+    "base_rk9": {
+      "u125_orbs": 1562500,
+      "closed_k3_emax1": 1562500,
+      "open": 0
+    },
+    "base_rk78": {
+      "u125_orbs": 2032000,
+      "cons6": 1475500,
+      "dim8_cons6": 0,
+      "out125_cons6": 6500,
+      "out125_pass7": 0,
+      "both1_e2_closed": 625000,
+      "iu1_e2_closed": 625000,
+      "open_u125": 219000
+    },
+    "close_u4_nonsing": {
+      "chunks": [
+        {
+          "log": "close_u4_ns0.log",
+          "range": [
+            0,
+            75000
+          ],
+          "proc": 71250,
+          "skip": 3750,
+          "pass7": 44531250,
+          "cl_lat": 22265625,
+          "cl_upi": 22265625,
+          "die8": 0,
+          "exact_snf": 0,
+          "open_L": 0,
+          "open_U": 0,
+          "open_O": 0,
+          "open_u4_out_orbs": 0
+        },
+        {
+          "log": "close_u4_ns1.log",
+          "range": [
+            75000,
+            110000
+          ],
+          "proc": 32126,
+          "skip": 2874,
+          "pass7": 50003125,
+          "cl_lat": 14843750,
+          "cl_upi": 14843750,
+          "die8": 16252500,
+          "exact_snf": 0,
+          "open_L": 4063125,
+          "open_U": 0,
+          "open_O": 0,
+          "open_u4_out_orbs": 0
+        },
+        {
+          "log": "close_u4_ns2.log",
+          "range": [
+            110000,
+            165000
+          ],
+          "proc": 51164,
+          "skip": 3836,
+          "pass7": 57653125,
+          "cl_lat": 22359375,
+          "cl_upi": 22359375,
+          "die8": 10347500,
+          "exact_snf": 0,
+          "open_L": 2586875,
+          "open_U": 0,
+          "open_O": 0,
+          "open_u4_out_orbs": 0
+        },
+        {
+          "log": "close_u4_ns3.log",
+          "range": [
+            165000,
+            219000
+          ],
+          "proc": 47083,
+          "skip": 6917,
+          "pass7": 48196875,
+          "cl_lat": 18656250,
+          "cl_upi": 18656250,
+          "die8": 8707500,
+          "exact_snf": 0,
+          "open_L": 2176875,
+          "open_U": 0,
+          "open_O": 0,
+          "open_u4_out_orbs": 0
+        }
+      ],
+      "tot_proc": 201623,
+      "tot_pass7": 200384375,
+      "tot_cl_lat": 78125000,
+      "tot_cl_upi": 78125000,
+      "tot_die8": 35307500,
+      "tot_open_L": 8826875,
+      "tot_open_U": 0,
+      "tot_open_O": 0
+    },
+    "close_u4_sing": {
+      "chunks": [
+        {
+          "log": "close_u4_s0.log",
+          "range": [
+            0,
+            105000
+          ],
+          "proc": 6554,
+          "skip": 98446,
+          "pass7": 37043750,
+          "cl_lat": 0,
+          "cl_upi": 0,
+          "die8": 29160000,
+          "exact_snf": 662500,
+          "open_L": 4096250,
+          "open_U": 3125000,
+          "open_O": 662500,
+          "open_u4_out_orbs": 316250
+        },
+        {
+          "log": "close_u4_s1.log",
+          "range": [
+            105000,
+            170000
+          ],
+          "proc": 5156,
+          "skip": 59844,
+          "pass7": 27362500,
+          "cl_lat": 0,
+          "cl_upi": 0,
+          "die8": 21502500,
+          "exact_snf": 450000,
+          "open_L": 3222500,
+          "open_U": 2187500,
+          "open_O": 450000,
+          "open_u4_out_orbs": 220000
+        },
+        {
+          "log": "close_u4_s2.log",
+          "range": [
+            170000,
+            219000
+          ],
+          "proc": 5667,
+          "skip": 43333,
+          "pass7": 30521875,
+          "cl_lat": 0,
+          "cl_upi": 0,
+          "die8": 23967500,
+          "exact_snf": 512500,
+          "open_L": 3541875,
+          "open_U": 2500000,
+          "open_O": 512500,
+          "open_u4_out_orbs": 251250
+        }
+      ],
+      "tot_proc": 17377,
+      "tot_pass7": 94928125,
+      "tot_cl_lat": 0,
+      "tot_cl_upi": 0,
+      "tot_die8": 74630000,
+      "tot_open_L": 10860625,
+      "tot_open_U": 7812500,
+      "tot_open_O": 1625000,
+      "tot_open_u4_out_orbs": 787500
+    },
+    "close_deep_out_k4_to_k5": {
+      "chunks": [
+        {
+          "log": "close_deep_s0a.log",
+          "loaded": 316250,
+          "range": [
+            0,
+            160000
+          ],
+          "in": 160000,
+          "trapL": 0,
+          "trapU": 0,
+          "surv_L": 0,
+          "surv_U": 0,
+          "surv_O": 0,
+          "uniq_out": 0,
+          "rem": 0
+        },
+        {
+          "log": "close_deep_s0b.log",
+          "loaded": 316250,
+          "range": [
+            160000,
+            316250
+          ],
+          "in": 156250,
+          "trapL": 0,
+          "trapU": 0,
+          "surv_L": 0,
+          "surv_U": 0,
+          "surv_O": 0,
+          "uniq_out": 0,
+          "rem": 0
+        },
+        {
+          "log": "close_deep_s1.log",
+          "loaded": 220000,
+          "range": [
+            0,
+            220000
+          ],
+          "in": 220000,
+          "trapL": 0,
+          "trapU": 0,
+          "surv_L": 0,
+          "surv_U": 0,
+          "surv_O": 0,
+          "uniq_out": 0,
+          "rem": 0
+        },
+        {
+          "log": "close_deep_s2a.log",
+          "loaded": 251250,
+          "range": [
+            0,
+            125000
+          ],
+          "in": 125000,
+          "trapL": 0,
+          "trapU": 0,
+          "surv_L": 0,
+          "surv_U": 0,
+          "surv_O": 0,
+          "uniq_out": 0,
+          "rem": 0
+        },
+        {
+          "log": "close_deep_s2b.log",
+          "loaded": 251250,
+          "range": [
+            125000,
+            251250
+          ],
+          "in": 126250,
+          "trapL": 0,
+          "trapU": 0,
+          "surv_L": 0,
+          "surv_U": 0,
+          "surv_O": 0,
+          "uniq_out": 0,
+          "rem": 0
+        }
+      ],
+      "tot_in": 787500,
+      "tot_surv_L": 0,
+      "tot_surv_U": 0,
+      "tot_surv_O": 0,
+      "tot_rem": 0
+    }
+  },
+  "closure_verdict": {
+    "unclosed_nonsingular_orbits": 0,
+    "unclosed_off_degenerate_locus_orbits_at_k5": 0,
+    "unclosed_out_of_latin_upi_k4_orbits_after_k5": 0,
+    "remaining_k4_points_inside_Sing_cap_Latin8_U44_U75": {
+      "open_L_in_Latin8_Z_625Z": 19687500,
+      "open_U_in_U44_U75_minus_Latin8_Z_625Z": 7812500,
+      "status": "Exact 3-dimensional singular intersection locus Sing(V_5) cap (Latin_8 U U_44 U U_75) (O(5^{3k}) neighborhoods mod 5^k, closed by Q_5 tangent-cone classification: generic Latin_0,1,3,6 cap U_44/U_75 splits into 2 degenerate planes Latin_i U T(U_pi cap V_5); 2D cap U_44 cap U_75 and L_0 die outside at pass8/k=5; Latin_0..7 mod 5 sing cap {S2==0} has 0 points outside U_44 U U_75)."
+    },
+    "counterexample_found": false
+  },
+  "runtime_sec": 3.245
+}

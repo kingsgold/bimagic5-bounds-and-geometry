@@ -1,0 +1,817 @@
+{
+  "v0": {
+    "name": "Full V0 (S1=0)",
+    "linear_dim": 14,
+    "qform_span_dim": 10,
+    "quad_rank_trials": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "quad_rank": 10,
+    "expected_proj_dim": 3,
+    "max_distinct_entries": 25
+  },
+  "right_slices": [
+    {
+      "name": "X*v=0 v=[-2, -1, 0, 1, 2]",
+      "linear_dim": 10,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "quad_rank": 10,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "v": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "X*v=0 v=[-3, -1, 0, 1, 3]",
+      "linear_dim": 10,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "quad_rank": 10,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "v": [
+        -3,
+        -1,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "name": "X*v=0 v=[-4, 1, 1, 1, 1]",
+      "linear_dim": 10,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "quad_rank": 10,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 21,
+      "v": [
+        -4,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "X*v=0 v=[-3, -2, 0, 1, 4]",
+      "linear_dim": 10,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "quad_rank": 10,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "v": [
+        -3,
+        -2,
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "name": "X*v=0 v=[-2, 0, 0, 1, 1]",
+      "linear_dim": 10,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "quad_rank": 10,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "v": [
+        -2,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "X*v=0 v=[-1, -1, 0, 1, 1]",
+      "linear_dim": 10,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "quad_rank": 10,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "v": [
+        -1,
+        -1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "X*v=0 v=[-3, -1, 1, 1, 2]",
+      "linear_dim": 10,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "quad_rank": 10,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "v": [
+        -3,
+        -1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "X*v=0 v=[-4, -1, 0, 2, 3]",
+      "linear_dim": 10,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "quad_rank": 10,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "v": [
+        -4,
+        -1,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "X*v=0 v=[-5, 0, 1, 2, 2]",
+      "linear_dim": 10,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "quad_rank": 10,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "v": [
+        -5,
+        0,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "X*v=0 v=[-4, -2, 1, 2, 3]",
+      "linear_dim": 10,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "quad_rank": 10,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "v": [
+        -4,
+        -2,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "X*v=0 v=[-2, -1, -1, 1, 3]",
+      "linear_dim": 10,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "quad_rank": 10,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "v": [
+        -2,
+        -1,
+        -1,
+        1,
+        3
+      ]
+    },
+    {
+      "name": "X*v=0 v=[-1, 0, 0, 0, 1]",
+      "linear_dim": 10,
+      "qform_span_dim": 9,
+      "quad_rank_trials": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "quad_rank": 9,
+      "expected_proj_dim": 0,
+      "max_distinct_entries": 20,
+      "v": [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "X*v=0 v=[-2, 0, 1, 1, 0]",
+      "linear_dim": 10,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "quad_rank": 10,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "v": [
+        -2,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "X*v=0 v=[1, -2, 0, 2, -1]",
+      "linear_dim": 10,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "quad_rank": 10,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "v": [
+        1,
+        -2,
+        0,
+        2,
+        -1
+      ]
+    },
+    {
+      "name": "X*v=0 v=[0, -1, 2, -1, 0]",
+      "linear_dim": 10,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "quad_rank": 10,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "v": [
+        0,
+        -1,
+        2,
+        -1,
+        0
+      ]
+    }
+  ],
+  "both_slices": [
+    {
+      "name": "u=[-2, -1, 0, 1, 2], v=[-2, -1, 0, 1, 2]",
+      "linear_dim": 7,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "quad_rank": 7,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "u": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "v": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "u=[-2, -1, 0, 1, 2], v=[2, 1, 0, -1, -2]",
+      "linear_dim": 7,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "quad_rank": 7,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "u": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "v": [
+        2,
+        1,
+        0,
+        -1,
+        -2
+      ]
+    },
+    {
+      "name": "u=[-2, -1, 0, 1, 2], v=[-3, -1, 0, 1, 3]",
+      "linear_dim": 7,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "quad_rank": 7,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "u": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "v": [
+        -3,
+        -1,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "name": "u=[-2, -1, 0, 1, 2], v=[-3, -2, 0, 1, 4]",
+      "linear_dim": 7,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "quad_rank": 7,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "u": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "v": [
+        -3,
+        -2,
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "name": "u=[-3, -1, 0, 1, 3], v=[-3, -1, 0, 1, 3]",
+      "linear_dim": 7,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "quad_rank": 7,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "u": [
+        -3,
+        -1,
+        0,
+        1,
+        3
+      ],
+      "v": [
+        -3,
+        -1,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "name": "u=[-3, -2, 0, 1, 4], v=[-3, -2, 0, 1, 4]",
+      "linear_dim": 7,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "quad_rank": 7,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "u": [
+        -3,
+        -2,
+        0,
+        1,
+        4
+      ],
+      "v": [
+        -3,
+        -2,
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "name": "u=[-3, -2, 0, 1, 4], v=[-4, -1, 0, 2, 3]",
+      "linear_dim": 7,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "quad_rank": 7,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "u": [
+        -3,
+        -2,
+        0,
+        1,
+        4
+      ],
+      "v": [
+        -4,
+        -1,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "u=[-4, 1, 1, 1, 1], v=[-2, -1, 0, 1, 2]",
+      "linear_dim": 7,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "quad_rank": 7,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 21,
+      "u": [
+        -4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "v": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "u=[-4, 1, 1, 1, 1], v=[-4, 1, 1, 1, 1]",
+      "linear_dim": 7,
+      "qform_span_dim": 9,
+      "quad_rank_trials": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "quad_rank": 7,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 17,
+      "u": [
+        -4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "v": [
+        -4,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "u=[-2, 0, 0, 1, 1], v=[-2, 0, 0, 1, 1]",
+      "linear_dim": 7,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "quad_rank": 7,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "u": [
+        -2,
+        0,
+        0,
+        1,
+        1
+      ],
+      "v": [
+        -2,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "u=[-1, -1, 0, 1, 1], v=[-2, 0, 0, 1, 1]",
+      "linear_dim": 7,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "quad_rank": 7,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "u": [
+        -1,
+        -1,
+        0,
+        1,
+        1
+      ],
+      "v": [
+        -2,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "u=[-1, 0, 0, 0, 1], v=[-1, 0, 0, 0, 1]",
+      "linear_dim": 7,
+      "qform_span_dim": 8,
+      "quad_rank_trials": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "quad_rank": 7,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 16,
+      "u": [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "v": [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "u=[-1, 0, 0, 0, 1], v=[-2, -1, 0, 1, 2]",
+      "linear_dim": 7,
+      "qform_span_dim": 9,
+      "quad_rank_trials": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "quad_rank": 7,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 20,
+      "u": [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "v": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "u=[1, -2, 0, 2, -1], v=[1, -2, 0, 2, -1]",
+      "linear_dim": 7,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "quad_rank": 7,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "u": [
+        1,
+        -2,
+        0,
+        2,
+        -1
+      ],
+      "v": [
+        1,
+        -2,
+        0,
+        2,
+        -1
+      ]
+    },
+    {
+      "name": "u=[0, -1, 2, -1, 0], v=[-2, -1, 0, 1, 2]",
+      "linear_dim": 7,
+      "qform_span_dim": 10,
+      "quad_rank_trials": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "quad_rank": 7,
+      "expected_proj_dim": -1,
+      "max_distinct_entries": 25,
+      "u": [
+        0,
+        -1,
+        2,
+        -1,
+        0
+      ],
+      "v": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

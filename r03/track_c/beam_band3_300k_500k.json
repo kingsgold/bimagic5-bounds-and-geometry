@@ -1,0 +1,18 @@
+{
+  "band": [300002,500000],
+  "subset": "all",
+  "runs": [
+    {"s2":498674,"B":631,"allowed":1263,"tuples":71248,"skeletons":1172820,"nodes":1172820,"sols24":0,"sols23":0,"time_sec":8.351},
+    {"s2":496166,"B":630,"allowed":1261,"tuples":70696,"skeletons":1454144,"nodes":1454144,"sols24":0,"sols23":0,"time_sec":8.34},
+    {"s2":491986,"B":627,"allowed":1255,"tuples":70334,"skeletons":904576,"nodes":904576,"sols24":0,"sols23":0,"time_sec":8.317},
+    {"s2":499906,"B":632,"allowed":1265,"tuples":70092,"skeletons":990376,"nodes":990376,"sols24":0,"sols23":0,"time_sec":8.359},
+    {"s2":486134,"B":623,"allowed":1247,"tuples":69240,"skeletons":1234874,"nodes":1234874,"sols24":0,"sols23":0,"time_sec":8.293},
+    {"s2":495814,"B":629,"allowed":1259,"tuples":69448,"skeletons":1383247,"nodes":1383247,"sols24":0,"sols23":0,"time_sec":8.315},
+    {"s2":493174,"B":628,"allowed":1257,"tuples":69252,"skeletons":1483889,"nodes":1483889,"sols24":0,"sols23":0,"time_sec":8.269},
+    {"s2":479446,"B":619,"allowed":1239,"tuples":68840,"skeletons":1389938,"nodes":1389938,"sols24":0,"sols23":0,"time_sec":8.237}
+  ],
+  "total_skeletons": 10013864,
+  "total_nodes": 10013864,
+  "total_24": 0,
+  "total_23": 0
+}

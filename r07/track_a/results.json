@@ -1,0 +1,308 @@
+{
+  "track": "r07/track_a",
+  "verify_self_test": "SELF_TEST_PASS",
+  "mission_1_vnondeg_audit": {
+    "r05_9plus5": {
+      "total_exact_Q_hits": 1078,
+      "unique_proj_pts": 1078,
+      "unique_g32_orbits": 539,
+      "dist_histogram": {
+        "4": 4,
+        "5": 144,
+        "6": 900,
+        "8": 2,
+        "9": 8,
+        "10": 8,
+        "11": 2,
+        "12": 8,
+        "14": 2
+      },
+      "in_latin_8": 0,
+      "in_Upi_120": 1078,
+      "in_both_latin_and_Upi": 0,
+      "in_latin_only_dist": {},
+      "in_Upi_only_dist": {
+        "4": 4,
+        "5": 144,
+        "6": 900,
+        "8": 2,
+        "9": 8,
+        "10": 8,
+        "11": 2,
+        "12": 8,
+        "14": 2
+      },
+      "strictly_outside_latin_union_Upi": 0,
+      "strictly_outside_unique_proj": 0,
+      "strictly_outside_unique_g32_orbits": 0,
+      "strictly_outside_samples": []
+    },
+    "r05_solver_stats": {
+      "zero_dim": 16985,
+      "pos_dim": 122,
+      "exact_Q_hits": 1078,
+      "src_tmp_r05_h8.log": 670,
+      "src_tmp_r05_h9.log": 180,
+      "src_tmp_r05_h10.log": 228
+    },
+    "r06_6plus8": {
+      "total_exact_Q_hits": 3652,
+      "unique_proj_pts": 3652,
+      "unique_g32_orbits": 1194,
+      "dist_histogram": {
+        "2": 6,
+        "3": 254,
+        "4": 1008,
+        "5": 130,
+        "6": 2178,
+        "7": 2,
+        "8": 74
+      },
+      "in_latin_8": 0,
+      "in_Upi_120": 3652,
+      "in_both_latin_and_Upi": 0,
+      "in_latin_only_dist": {},
+      "in_Upi_only_dist": {
+        "2": 6,
+        "3": 254,
+        "4": 1008,
+        "5": 130,
+        "6": 2178,
+        "7": 2,
+        "8": 74
+      },
+      "strictly_outside_latin_union_Upi": 0,
+      "strictly_outside_unique_proj": 0,
+      "strictly_outside_unique_g32_orbits": 0,
+      "strictly_outside_samples": []
+    },
+    "r06_solver_stats": {
+      "zero_dim": 2958,
+      "pos_dim": 57,
+      "exact_Q_hits": 3652,
+      "src_hunt_H04.log": 863,
+      "src_hunt_H5.log": 737,
+      "src_hunt_H6.log": 751,
+      "src_hunt_H7.log": 1301
+    },
+    "U_pi_120_dims_in_V0": {
+      "8": 118,
+      "9": 2
+    },
+    "combined_exact_Q_hits_r05_r06": 4730,
+    "combined_strictly_outside_latin_union_Upi": 0
+  },
+  "mission_2_transpose_8plus6": {
+    "dim_V0": 14,
+    "dim_V_sym": 8,
+    "dim_V_skew": 6,
+    "sublattice_index": 32,
+    "num_proj_g32_symmetries_on_P5": 8,
+    "univ_ns_A_dim": 0,
+    "univ_ns_B_dim": 0,
+    "v_skew_cap_v5": {
+      "hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          -6,
+          0,
+          16,
+          0,
+          -30,
+          16,
+          15,
+          -16,
+          4
+        ],
+        "reduced_numerator": [
+          1,
+          5,
+          9,
+          5,
+          -4,
+          -4
+        ],
+        "affine_dim": 1,
+        "proj_dim": 0,
+        "degree": 12,
+        "hilbert_poly_at_0": 12,
+        "arith_genus_if_curve": null
+      },
+      "charts": [
+        {
+          "chart": "b0=1",
+          "quot_dim": 12,
+          "ddf": [
+            [
+              2,
+              6
+            ]
+          ],
+          "n_fp_pts": 0
+        },
+        {
+          "chart": "b1=1",
+          "unit_ideal": true
+        },
+        {
+          "chart": "b2=1",
+          "unit_ideal": true
+        },
+        {
+          "chart": "b3=1",
+          "unit_ideal": true
+        },
+        {
+          "chart": "b4=1",
+          "unit_ideal": true
+        },
+        {
+          "chart": "b5=1",
+          "unit_ideal": true
+        }
+      ],
+      "any_rational_Q_point": false
+    },
+    "rank_drop_locus": {
+      "num_distinct_minors": 69,
+      "hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          0,
+          0,
+          -45,
+          129,
+          -145,
+          75,
+          -14,
+          -4,
+          6,
+          -4,
+          1
+        ],
+        "reduced_numerator": [
+          1,
+          3,
+          6,
+          10,
+          -30,
+          15,
+          0,
+          0,
+          1,
+          -1
+        ],
+        "affine_dim": 3,
+        "proj_dim": 2,
+        "degree": 5,
+        "hilbert_poly_at_0": 4,
+        "arith_genus_if_curve": null
+      },
+      "F_1000003_set_theoretic_union_exact": true,
+      "F_1000033_set_theoretic_union_exact": true,
+      "components": "5 P^2 coordinate-row-zero planes P_0..P_4 + 1 invariant line L_skew = {[0, b1, 0, -b4, b4, -b4]}",
+      "forced_max_distinct_across_entire_locus": 21,
+      "any_dist25_possible_on_rank_drop": false
+    },
+    "hunt_shells": [
+      {
+        "H": 4,
+        "min_H": 0,
+        "min_md": 25,
+        "p_f4": 1000003,
+        "time_s": 5.85907,
+        "total_prim": 257544,
+        "canon_orbits": 92542,
+        "rank_drop": 364,
+        "md_rej": 54612,
+        "real_rej": 473,
+        "mac_rej": 36815,
+        "f4_ran": 278,
+        "candidates": 278,
+        "exact_Q_hits": 360
+      },
+      {
+        "H": 5,
+        "min_H": 5,
+        "min_md": 25,
+        "p_f4": 1000003,
+        "time_s": 16.9826,
+        "total_prim": 619696,
+        "canon_orbits": 221756,
+        "rank_drop": 350,
+        "md_rej": 109658,
+        "real_rej": 1632,
+        "mac_rej": 109603,
+        "f4_ran": 513,
+        "candidates": 513,
+        "exact_Q_hits": 524
+      },
+      {
+        "H": 6,
+        "min_H": 6,
+        "min_md": 25,
+        "p_f4": 1000003,
+        "time_s": 45.7965,
+        "total_prim": 1469528,
+        "canon_orbits": 524851,
+        "rank_drop": 337,
+        "md_rej": 222943,
+        "real_rej": 4454,
+        "mac_rej": 296155,
+        "f4_ran": 962,
+        "candidates": 962,
+        "exact_Q_hits": 906
+      },
+      {
+        "H": 7,
+        "min_H": 7,
+        "min_md": 25,
+        "p_f4": 1000003,
+        "time_s": 108.608,
+        "total_prim": 3281544,
+        "canon_orbits": 1171587,
+        "rank_drop": 687,
+        "md_rej": 453219,
+        "real_rej": 10432,
+        "mac_rej": 705451,
+        "f4_ran": 1798,
+        "candidates": 1798,
+        "exact_Q_hits": 1128
+      }
+    ],
+    "hunt_totals": {
+      "box": "[-7, 7]^6",
+      "time_s": 177.246,
+      "total_prim": 5628312,
+      "canon_orbits": 2010736,
+      "rank_drop": 1738,
+      "rank_drop_md25_count": 0,
+      "md_rej": 840432,
+      "real_rej": 16991,
+      "mac_rej": 1148024,
+      "f4_ran": 3551,
+      "candidates": 3551,
+      "zero_dim": 3551,
+      "pos_dim": 0,
+      "exact_Q_hits": 2918,
+      "unique_proj_pts": 2918,
+      "unique_g32_orbits": 1459,
+      "dist_histogram": {
+        "4": 8,
+        "5": 2876,
+        "6": 2,
+        "7": 4,
+        "8": 28
+      },
+      "best_dist_Q": 8,
+      "in_latin_8": 2866,
+      "in_Upi_120": 2918,
+      "in_both_latin_and_Upi": 2866,
+      "strictly_outside_latin_union_Upi": 0
+    }
+  },
+  "all_three_splits_combined_Q_hits": 7648,
+  "all_three_splits_strictly_outside_latin_union_Upi": 0
+}

@@ -1,0 +1,346 @@
+{
+  "track": "A (Semi-Bimagic & V0 Algebra)",
+  "round": "r02",
+  "valid_25_distinct_bimagic5_found": false,
+  "best_semi_bimagic_score": "22/24",
+  "max_distinct_exact_V0_solution_found": 12,
+  "mission1_semi_bimagic": {
+    "varieties": {
+      "S_16": {
+        "linear_dim": 16,
+        "proj_space": "P^15",
+        "quad_rank": 8,
+        "expected_proj_dim": 7,
+        "best_22_jrank": 8,
+        "best_22_tan_dim": 8,
+        "best_22_tan_max_distinct": 25,
+        "smooth_M2_orbits_with_tan_dist_25": 213
+      },
+      "S_inv4": {
+        "linear_dim": 8,
+        "proj_space": "P^7",
+        "quad_rank": 4,
+        "expected_proj_dim": 3,
+        "D0_D1_S1_zero_auto": true,
+        "best_22_jrank": 4,
+        "best_22_tan_dim": 4,
+        "best_22_W_dim": 3,
+        "best_22_q_rank_on_W": 4,
+        "best_22_p1_lines_in_W": 0
+      },
+      "S_skew": {
+        "linear_dim": 8,
+        "proj_space": "P^7",
+        "quad_rank": 4,
+        "expected_proj_dim": 3,
+        "D0_D1_S1_zero_auto": true,
+        "isomorphic_to_S_inv4_under_S5xS5": true
+      },
+      "S_inv5": {
+        "linear_dim": 8,
+        "proj_space": "P^7",
+        "quad_rank": 4,
+        "expected_proj_dim": 3,
+        "D0_D1_S1_zero_auto": false,
+        "isomorphic_to_S_inv4_under_S5xS5": true
+      },
+      "S_inv5_V0": {
+        "linear_dim": 7,
+        "proj_space": "P^6",
+        "quad_rank": 4,
+        "expected_proj_dim": 2,
+        "note": "D0+D1=0 automatically, forcing D0=0 gives 1 linear constraint -> P^6, 2-fold"
+      }
+    },
+    "infinite_families_and_subspaces": {
+      "cayley_orthogonal_6fold": {
+        "parametrization": "X(K) = 5*(I_5 - K)*(I_5 + K)^{-1} - J_5 for skew-symmetric K with K*1=0 (dim 6)",
+        "rational_variety_in_S16": true,
+        "real_intersection_with_V_GN_100": {
+          "best_res": 2.719e-16,
+          "25_distinct_converged": 72
+        },
+        "box_scan_K_in_neg3_to_3": {
+          "tested": 60025,
+          "n_25_distinct": 3526,
+          "max_pair_score": "21/24"
+        },
+        "rank2_curve_scan_300k": {
+          "curves_tested": 300000,
+          "rational_roots_found": 786760,
+          "n_25_distinct": 244643,
+          "max_pair_score": "22/24",
+          "max_transversal_both_S1_S2": 0,
+          "runtime_s": 17.1885
+        }
+      },
+      "S_inv4_p15_conic_elimination": {
+        "splitting": "4_+ + 4_- under perm 15 (2 even quad forms, 2 4x4 bilinear odd forms)",
+        "B_48_exhaustive": {
+          "u_plus_tested": 40752448,
+          "rational_hits": 24541,
+          "unique_25_distinct": 181,
+          "best_pair_score": "22/24",
+          "runtime_s": 56.7449
+        }
+      },
+      "S_skew_p4_conic_elimination": {
+        "splitting": "4_+ + 4_- under perm 4 (2 even quad forms, 2 4x4 bilinear odd forms)",
+        "B_30_exhaustive": {
+          "u_plus_tested": 6354800,
+          "rational_hits": 10530,
+          "unique_25_distinct": 97,
+          "best_pair_score": "22/24",
+          "runtime_s": 7.60258
+        }
+      },
+      "O2xO2_in_S_skew_Q_obstruction": "det(G_+)/det(G_-) = 20/4 = 5 (non-square in Q), obstructing rational O2 x O2",
+      "constant_diagonal_P1_in_S16": "5*P0 + lam*A in S_16 iff A in S_16 has constant diagonal (forces <=21 distinct)"
+    }
+  },
+  "mission2_V_and_B23_and_M10": {
+    "B23_analysis": {
+      "W_quadrics_in_P2_exact_roots": 2,
+      "second_P1_in_T_B23": "-7*P23 + 5*w1 (z=0, y*(x + 7/5 y) = 0)",
+      "singular_lams_on_P23_plus_lam_B23": [
+        "0",
+        "2/3"
+      ],
+      "M2_branching_P1s_count": 80,
+      "M2_branching_P1s_max_distinct": 6,
+      "M2_orbit_reps_3pt_conics_rk1": 47,
+      "M2_orbit_reps_3pt_bezout_rk2": 2126,
+      "M2_orbit_reps_conic_bezout_max_distinct": 6,
+      "exact_rational_conic_surface_through_B23": {
+        "v1_family": "a*P23 + (w1 + 3*w2)",
+        "t3_compat_rank": 2,
+        "t4_quadrics_rank": 1,
+        "parabola_square_term": "(3*t1 + 4*t2)^2",
+        "geometric_reason_dist_6": "Lies inside a 6-symbol partial-Latin rational quadric 2-fold L_6 cap V (max distinct = 6)"
+      }
+    },
+    "exhaustive_small_M_census_V0": {
+      "M_le_2": {
+        "total": 5024,
+        "max_distinct": 5,
+        "time_s": 0.0321
+      },
+      "M_le_3": {
+        "total": 14864,
+        "max_distinct": 5,
+        "time_s": 0.1773
+      },
+      "M_le_4": {
+        "total": 38584,
+        "max_distinct": 5,
+        "time_s": 0.5863
+      },
+      "M_le_5": {
+        "total": 81432,
+        "max_distinct": 8,
+        "dist_6": 192,
+        "dist_8": 32,
+        "time_s": 1.7944
+      },
+      "M_le_6": {
+        "total": 156232,
+        "max_distinct": 8,
+        "dist_6": 960,
+        "dist_8": 64,
+        "time_s": 4.385
+      },
+      "M_le_7": {
+        "total": 269160,
+        "max_distinct": 8,
+        "dist_6": 1536,
+        "dist_7": 32,
+        "dist_8": 96,
+        "time_s": 9.2344
+      },
+      "M_le_8": {
+        "total": 439696,
+        "max_distinct": 8,
+        "dist_6": 3456,
+        "dist_7": 64,
+        "dist_8": 128,
+        "time_s": 19.482
+      },
+      "M_le_9": {
+        "total": 675168,
+        "max_distinct": 12,
+        "dist_6": 4800,
+        "dist_7": 96,
+        "dist_8": 160,
+        "dist_12": 32,
+        "time_s": 33.9836
+      },
+      "M_le_10": {
+        "total": 1000352,
+        "max_distinct": 12,
+        "by_distinct": {
+          "2": 1184,
+          "3": 60608,
+          "4": 304928,
+          "5": 626880,
+          "6": 6336,
+          "7": 96,
+          "8": 288,
+          "12": 32
+        },
+        "primitive_orbits_dist_ge_6": 126,
+        "time_s": 60.0997
+      }
+    },
+    "D12_highlight": {
+      "M": 9,
+      "S2": 124,
+      "distinct_entries": 12,
+      "grid": [
+        [
+          -7,
+          -5,
+          4,
+          5,
+          3
+        ],
+        [
+          8,
+          1,
+          -3,
+          -7,
+          1
+        ],
+        [
+          -3,
+          -1,
+          7,
+          4,
+          -7
+        ],
+        [
+          1,
+          -4,
+          -7,
+          3,
+          7
+        ],
+        [
+          1,
+          9,
+          -1,
+          -5,
+          -4
+        ]
+      ],
+      "jrank_v0": 10,
+      "tan_dim_v0": 4,
+      "q_rank_on_W": 5,
+      "tan_max_distinct_1st_order": 15,
+      "max_distinct_2nd_order": 15,
+      "t3_compat_conics_in_neg3_3": 0
+    }
+  },
+  "mission3_partial_symmetry_twofolds": {
+    "pencil_signature_theorem": {
+      "min_max_p_n_across_V0_pencil": 3,
+      "min_rank_forms": "shared-cell differences (e.g. R0-C0, R0-D0, D0-D1) have rank 6 and signature (3+, 3-); parallel lines (R0-R1, C0-C1) have rank 8 and signature (4+, 4-)",
+      "consequence_dim_12": "By Sylvester inertia, NO codimension-2 (dim 12) linear subspace of V0 can annihilate any nonzero pencil form -> every dim 12 subspace has quad_rank=10 and expected_proj_dim=1",
+      "pairs_of_rk6_forms_staying_max_pn_le_3": 0
+    },
+    "identified_25_distinct_twofolds": [
+      {
+        "name": "x_{0,0}=0",
+        "dim": 13,
+        "quad_rank": 10,
+        "exp_proj_dim": 2,
+        "max_dist": 25,
+        "m10_dist6_orbits": 26,
+        "real_gn_25_of_40": 27
+      },
+      {
+        "name": "x_{0,1}=0",
+        "dim": 13,
+        "quad_rank": 10,
+        "exp_proj_dim": 2,
+        "max_dist": 25,
+        "m10_dist6_orbits": 27,
+        "real_gn_25_of_40": 31
+      },
+      {
+        "name": "x_{0,2}=0",
+        "dim": 13,
+        "quad_rank": 10,
+        "exp_proj_dim": 2,
+        "max_dist": 25,
+        "m10_dist6_orbits": 27,
+        "real_gn_25_of_40": 35
+      },
+      {
+        "name": "x_{1,1}=0",
+        "dim": 13,
+        "quad_rank": 10,
+        "exp_proj_dim": 2,
+        "max_dist": 25,
+        "m10_dist6_orbits": 26,
+        "real_gn_25_of_40": 33
+      },
+      {
+        "name": "x_{1,2}=0",
+        "dim": 13,
+        "quad_rank": 10,
+        "exp_proj_dim": 2,
+        "max_dist": 25,
+        "m10_dist6_orbits": 27,
+        "real_gn_25_of_40": 28
+      },
+      {
+        "name": "x_{2,2}=0",
+        "dim": 13,
+        "quad_rank": 10,
+        "exp_proj_dim": 2,
+        "max_dist": 25,
+        "m10_dist6_orbits": 7,
+        "real_gn_25_of_40": 31
+      },
+      {
+        "name": "single_pair_skew_hyperplane (e.g. x00+x44=0)",
+        "dim": 13,
+        "quad_rank": 10,
+        "exp_proj_dim": 2,
+        "max_dist": 25
+      }
+    ],
+    "other_partial_symmetries_tested": {
+      "R0=-R4_direct": {
+        "dim": 10,
+        "q_rk": 9,
+        "exp_pdim": 0
+      },
+      "R0=-R4_rev": {
+        "dim": 10,
+        "q_rk": 9,
+        "exp_pdim": 0
+      },
+      "D0=-D1_hflip": {
+        "dim": 10,
+        "q_rk": 9,
+        "exp_pdim": 0
+      },
+      "R2_skew": {
+        "dim": 12,
+        "q_rk": 10,
+        "exp_pdim": 1
+      },
+      "H0_Householder_D0_D1": {
+        "dim": 11,
+        "q_rk": 9,
+        "exp_pdim": 1
+      },
+      "H0_Householder_R0_C0": {
+        "dim": 11,
+        "q_rk": 9,
+        "exp_pdim": 1
+      }
+    }
+  }
+}

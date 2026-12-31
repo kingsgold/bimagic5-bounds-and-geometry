@@ -1,0 +1,14 @@
+{
+  "band": [36002,300000],
+  "subset": "014mod5",
+  "runs": [
+    {"s2":298034,"B":488,"allowed":585,"tuples":8390,"skeletons":238556,"nodes":238556,"sols24":0,"sols23":0,"time_sec":6.061},
+    {"s2":297946,"B":488,"allowed":585,"tuples":0,"skeletons":0,"nodes":0,"sols24":0,"sols23":0,"time_sec":0.03988},
+    {"s2":295394,"B":486,"allowed":585,"tuples":8298,"skeletons":376549,"nodes":376549,"sols24":0,"sols23":0,"time_sec":6.042},
+    {"s2":295306,"B":486,"allowed":585,"tuples":0,"skeletons":0,"nodes":0,"sols24":0,"sols23":0,"time_sec":0.05352}
+  ],
+  "total_skeletons": 615105,
+  "total_nodes": 615105,
+  "total_24": 0,
+  "total_23": 0
+}

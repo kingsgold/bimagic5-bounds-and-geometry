@@ -1,0 +1,813 @@
+{
+  "split": "inv_4 (perm 4: ring-swap (0 1)(3 4))",
+  "dimensions": {
+    "dim_V0": 14,
+    "dim_A_Vplus": 6,
+    "dim_B_Vminus": 8,
+    "sublattice_index": 64,
+    "centralizer_order": 16,
+    "projective_A_sym_count": 8,
+    "num_odd_bilinear_eqs": 4,
+    "num_even_quad_eqs": 6,
+    "universal_kernel_A": 0,
+    "universal_kernel_B": 0,
+    "v_plus_cap_v5_hilbert": {
+      "numerator_full": [
+        1,
+        0,
+        -6,
+        0,
+        22,
+        -22,
+        -6,
+        20,
+        -11,
+        2
+      ],
+      "reduced_numerator": [
+        1,
+        4,
+        4,
+        -4,
+        -3,
+        2
+      ],
+      "affine_dim": 2,
+      "proj_dim": 1,
+      "degree": 4,
+      "hilbert_poly_at_0": 6,
+      "arith_genus_if_curve": -5
+    }
+  },
+  "ladder_verification": [
+    {
+      "orbit_idx": 0,
+      "dist": 15,
+      "s2": 436,
+      "min_prim_A_height_over_G32": 16,
+      "prim_A": [
+        5,
+        -13,
+        3,
+        -16,
+        4,
+        5
+      ],
+      "B_scaled": [
+        "-11",
+        "25",
+        "-6",
+        "25",
+        "-9",
+        "23",
+        "18",
+        "-23"
+      ]
+    },
+    {
+      "orbit_idx": 1,
+      "dist": 14,
+      "s2": 524,
+      "min_prim_A_height_over_G32": 12,
+      "prim_A": [
+        9,
+        -1,
+        -10,
+        8,
+        12,
+        5
+      ],
+      "B_scaled": [
+        "-15",
+        "23",
+        "-21",
+        "8",
+        "-31",
+        "9",
+        "2",
+        "-9"
+      ]
+    },
+    {
+      "orbit_idx": 2,
+      "dist": 15,
+      "s2": 964,
+      "min_prim_A_height_over_G32": 22,
+      "prim_A": [
+        -9,
+        1,
+        22,
+        -21,
+        -3,
+        9
+      ],
+      "B_scaled": [
+        "-31",
+        "9",
+        "16",
+        "27",
+        "-29",
+        "40",
+        "8",
+        "-40"
+      ]
+    },
+    {
+      "orbit_idx": 3,
+      "dist": 15,
+      "s2": 2636,
+      "min_prim_A_height_over_G32": 28,
+      "prim_A": [
+        -20,
+        5,
+        -5,
+        -6,
+        0,
+        28
+      ],
+      "B_scaled": [
+        "30",
+        "-19",
+        "9",
+        "-18",
+        "76",
+        "-42",
+        "-31",
+        "42"
+      ]
+    },
+    {
+      "orbit_idx": 4,
+      "dist": 15,
+      "s2": 2804,
+      "min_prim_A_height_over_G32": 29,
+      "prim_A": [
+        14,
+        19,
+        26,
+        -27,
+        15,
+        29
+      ],
+      "B_scaled": [
+        "-36",
+        "-10",
+        "42",
+        "51",
+        "-41",
+        "42",
+        "-10",
+        "-42"
+      ]
+    },
+    {
+      "orbit_idx": 5,
+      "dist": 15,
+      "s2": 2860,
+      "min_prim_A_height_over_G32": 35,
+      "prim_A": [
+        27,
+        -11,
+        12,
+        -35,
+        35,
+        13
+      ],
+      "B_scaled": [
+        "-19",
+        "37",
+        "-24",
+        "71",
+        "15",
+        "22",
+        "36",
+        "-22"
+      ]
+    },
+    {
+      "orbit_idx": 6,
+      "dist": 15,
+      "s2": 3856,
+      "min_prim_A_height_over_G32": 22,
+      "prim_A": [
+        -9,
+        1,
+        22,
+        -21,
+        -3,
+        9
+      ],
+      "B_scaled": [
+        "-31",
+        "9",
+        "16",
+        "27",
+        "-29",
+        "40",
+        "8",
+        "-40"
+      ]
+    },
+    {
+      "orbit_idx": 7,
+      "dist": 15,
+      "s2": 3924,
+      "min_prim_A_height_over_G32": 16,
+      "prim_A": [
+        5,
+        -13,
+        3,
+        -16,
+        4,
+        5
+      ],
+      "B_scaled": [
+        "-11",
+        "25",
+        "-6",
+        "25",
+        "-9",
+        "23",
+        "18",
+        "-23"
+      ]
+    },
+    {
+      "orbit_idx": 8,
+      "dist": 15,
+      "s2": 4460,
+      "min_prim_A_height_over_G32": 39,
+      "prim_A": [
+        39,
+        -17,
+        -31,
+        -14,
+        14,
+        39
+      ],
+      "B_scaled": [
+        "-1",
+        "113",
+        "-56",
+        "39",
+        "-75",
+        "43",
+        "84",
+        "-43"
+      ]
+    },
+    {
+      "orbit_idx": 9,
+      "dist": 15,
+      "s2": 4684,
+      "min_prim_A_height_over_G32": 63,
+      "prim_A": [
+        -21,
+        -53,
+        10,
+        -63,
+        -21,
+        3
+      ],
+      "B_scaled": [
+        "-67",
+        "45",
+        "28",
+        "45",
+        "-23",
+        "76",
+        "56",
+        "-76"
+      ]
+    },
+    {
+      "orbit_idx": 10,
+      "dist": 15,
+      "s2": 4724,
+      "min_prim_A_height_over_G32": 40,
+      "prim_A": [
+        -8,
+        20,
+        40,
+        -35,
+        21,
+        31
+      ],
+      "B_scaled": [
+        "-30",
+        "-17",
+        "38",
+        "72",
+        "-61",
+        "66",
+        "-9",
+        "-66"
+      ]
+    }
+  ],
+  "rank_drop_classification": {
+    "num_distinct_4x4_minors": 70,
+    "H4_rank_distribution": {
+      "2": 2,
+      "3": 108,
+      "4": 257434
+    },
+    "H6_observed_rank_drop_pts": 49,
+    "H6_points_by_line": {
+      "L2": 13,
+      "L1": 18,
+      "L3": 17,
+      "P_iso": 1
+    },
+    "lines_over_Q": {
+      "orbit_A_size4_mult1_each": [
+        "L1_orbA0: span([0,0,1,0,0,0], [0,0,0,1,0,1])  [a0=a1=a4=0, a3=a5]",
+        "L2_orbA1: span([0,0,0,0,1,0], [0,0,1,0,0,-1]) [a0=a1=a3=0, a2=-a5]",
+        "L5_orbA2: span([1,0,-1,0,-1,1], [0,1,0,0,0,0]) [a3=0, a0=a5, a2=-a5, a4=-a5]",
+        "L6_orbA3: span([1,0,0,1,0,1], [0,1,1,0,1,0])  [a0=a5, a1=a4, a2=a4, a3=a5]"
+      ],
+      "orbit_B_size1_fixed_mult3": [
+        "L3_orbB0: span([0,1,1,0,0,0], [1,0,-1,1,-1,2]) [a0=a3=-a4, a5=2*a0, a0-a1+a2=0; contains rk=2 pt [1,2,1,1,-1,2]]"
+      ],
+      "isolated_0dim_Q_orbit_size4": [
+        "[1,2,1,-4,-1,2], [1,2,1,6,-1,2], [6,-3,-4,1,-1,2], [4,3,4,-1,1,-2] (all rk=3; unit ideal in 5-var quad solve)"
+      ],
+      "isolated_0dim_Qi_conjugates": [
+        "8 conjugate points over Q(i) (4 pairs, e.g. [4, -7, -6, (3+-5i)/2, -4, 3]), residual 0-dim degree 20 = 4*1 + 8*2 (with mult)"
+      ]
+    },
+    "F_1000003": {
+      "p": 1000003,
+      "full_locus": {
+        "numerator_full": [
+          1,
+          0,
+          0,
+          0,
+          -63,
+          196,
+          -238,
+          132,
+          -28
+        ],
+        "reduced_numerator": [
+          1,
+          4,
+          10,
+          20,
+          -28
+        ],
+        "affine_dim": 2,
+        "proj_dim": 1,
+        "degree": 7,
+        "hilbert_poly_at_0": 35,
+        "arith_genus_if_curve": -34
+      },
+      "saturation_steps": [
+        {
+          "saturated": "L1_orbA0",
+          "line_in_locus": true,
+          "hilbert": {
+            "numerator_full": [
+              1,
+              0,
+              0,
+              -4,
+              -44,
+              160,
+              -204,
+              116,
+              -25
+            ],
+            "reduced_numerator": [
+              1,
+              4,
+              10,
+              16,
+              -25
+            ],
+            "affine_dim": 2,
+            "proj_dim": 1,
+            "degree": 6,
+            "hilbert_poly_at_0": 34,
+            "arith_genus_if_curve": -33
+          }
+        },
+        {
+          "saturated": "L2_orbA1",
+          "line_in_locus": true,
+          "hilbert": {
+            "numerator_full": [
+              1,
+              0,
+              0,
+              -8,
+              -25,
+              124,
+              -170,
+              100,
+              -22
+            ],
+            "reduced_numerator": [
+              1,
+              4,
+              10,
+              12,
+              -22
+            ],
+            "affine_dim": 2,
+            "proj_dim": 1,
+            "degree": 5,
+            "hilbert_poly_at_0": 33,
+            "arith_genus_if_curve": -32
+          }
+        },
+        {
+          "saturated": "L5_orbA2",
+          "line_in_locus": true,
+          "hilbert": {
+            "numerator_full": [
+              1,
+              0,
+              0,
+              -12,
+              -6,
+              88,
+              -136,
+              84,
+              -19
+            ],
+            "reduced_numerator": [
+              1,
+              4,
+              10,
+              8,
+              -19
+            ],
+            "affine_dim": 2,
+            "proj_dim": 1,
+            "degree": 4,
+            "hilbert_poly_at_0": 32,
+            "arith_genus_if_curve": -31
+          }
+        },
+        {
+          "saturated": "L6_orbA3",
+          "line_in_locus": true,
+          "hilbert": {
+            "numerator_full": [
+              1,
+              0,
+              0,
+              -16,
+              13,
+              52,
+              -102,
+              68,
+              -16
+            ],
+            "reduced_numerator": [
+              1,
+              4,
+              10,
+              4,
+              -16
+            ],
+            "affine_dim": 2,
+            "proj_dim": 1,
+            "degree": 3,
+            "hilbert_poly_at_0": 31,
+            "arith_genus_if_curve": -30
+          }
+        },
+        {
+          "saturated": "L3_orbB0",
+          "line_in_locus": true,
+          "hilbert": {
+            "numerator_full": [
+              1,
+              0,
+              -4,
+              -12,
+              50,
+              -56,
+              20,
+              4,
+              -3
+            ],
+            "reduced_numerator": [
+              1,
+              5,
+              11,
+              3
+            ],
+            "affine_dim": 1,
+            "proj_dim": 0,
+            "degree": 20,
+            "hilbert_poly_at_0": 20,
+            "arith_genus_if_curve": null
+          }
+        }
+      ],
+      "residual_0dim_hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          -4,
+          -12,
+          50,
+          -56,
+          20,
+          4,
+          -3
+        ],
+        "reduced_numerator": [
+          1,
+          5,
+          11,
+          3
+        ],
+        "affine_dim": 1,
+        "proj_dim": 0,
+        "degree": 20,
+        "hilbert_poly_at_0": 20,
+        "arith_genus_if_curve": null
+      }
+    },
+    "F_1000033": {
+      "p": 1000033,
+      "full_locus": {
+        "numerator_full": [
+          1,
+          0,
+          0,
+          0,
+          -63,
+          196,
+          -238,
+          132,
+          -28
+        ],
+        "reduced_numerator": [
+          1,
+          4,
+          10,
+          20,
+          -28
+        ],
+        "affine_dim": 2,
+        "proj_dim": 1,
+        "degree": 7,
+        "hilbert_poly_at_0": 35,
+        "arith_genus_if_curve": -34
+      },
+      "saturation_steps": [
+        {
+          "saturated": "L1_orbA0",
+          "line_in_locus": true,
+          "hilbert": {
+            "numerator_full": [
+              1,
+              0,
+              0,
+              -4,
+              -44,
+              160,
+              -204,
+              116,
+              -25
+            ],
+            "reduced_numerator": [
+              1,
+              4,
+              10,
+              16,
+              -25
+            ],
+            "affine_dim": 2,
+            "proj_dim": 1,
+            "degree": 6,
+            "hilbert_poly_at_0": 34,
+            "arith_genus_if_curve": -33
+          }
+        },
+        {
+          "saturated": "L2_orbA1",
+          "line_in_locus": true,
+          "hilbert": {
+            "numerator_full": [
+              1,
+              0,
+              0,
+              -8,
+              -25,
+              124,
+              -170,
+              100,
+              -22
+            ],
+            "reduced_numerator": [
+              1,
+              4,
+              10,
+              12,
+              -22
+            ],
+            "affine_dim": 2,
+            "proj_dim": 1,
+            "degree": 5,
+            "hilbert_poly_at_0": 33,
+            "arith_genus_if_curve": -32
+          }
+        },
+        {
+          "saturated": "L5_orbA2",
+          "line_in_locus": true,
+          "hilbert": {
+            "numerator_full": [
+              1,
+              0,
+              0,
+              -12,
+              -6,
+              88,
+              -136,
+              84,
+              -19
+            ],
+            "reduced_numerator": [
+              1,
+              4,
+              10,
+              8,
+              -19
+            ],
+            "affine_dim": 2,
+            "proj_dim": 1,
+            "degree": 4,
+            "hilbert_poly_at_0": 32,
+            "arith_genus_if_curve": -31
+          }
+        },
+        {
+          "saturated": "L6_orbA3",
+          "line_in_locus": true,
+          "hilbert": {
+            "numerator_full": [
+              1,
+              0,
+              0,
+              -16,
+              13,
+              52,
+              -102,
+              68,
+              -16
+            ],
+            "reduced_numerator": [
+              1,
+              4,
+              10,
+              4,
+              -16
+            ],
+            "affine_dim": 2,
+            "proj_dim": 1,
+            "degree": 3,
+            "hilbert_poly_at_0": 31,
+            "arith_genus_if_curve": -30
+          }
+        },
+        {
+          "saturated": "L3_orbB0",
+          "line_in_locus": true,
+          "hilbert": {
+            "numerator_full": [
+              1,
+              0,
+              -4,
+              -12,
+              50,
+              -56,
+              20,
+              4,
+              -3
+            ],
+            "reduced_numerator": [
+              1,
+              5,
+              11,
+              3
+            ],
+            "affine_dim": 1,
+            "proj_dim": 0,
+            "degree": 20,
+            "hilbert_poly_at_0": 20,
+            "arith_genus_if_curve": null
+          }
+        }
+      ],
+      "residual_0dim_hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          -4,
+          -12,
+          50,
+          -56,
+          20,
+          4,
+          -3
+        ],
+        "reduced_numerator": [
+          1,
+          5,
+          11,
+          3
+        ],
+        "affine_dim": 1,
+        "proj_dim": 0,
+        "degree": 20,
+        "hilbert_poly_at_0": 20,
+        "arith_genus_if_curve": null
+      }
+    }
+  },
+  "exhaustive_H6_search": {
+    "box": "[-6, 6]^6 primitive gcd=1 canonical sign",
+    "total_prim_vectors": 2346768,
+    "canon_orbits": 1045088,
+    "rank_hist": [
+      0,
+      0,
+      1,
+      48,
+      1045039
+    ],
+    "shell_logs": [
+      [
+        "hunt_inv4_H04.log",
+        "DONE H=4 min_H=0 a0=[0,4] min_md=0 p_f4=1000003 time=16.0017s"
+      ],
+      [
+        "hunt_inv4_H04.log",
+        "total_prim=257544 canon_orbits=114623 rank_hist=[0,0,1,25,114597] rank_drop=26 md_rej=0 real_rej=2533 mac_rej=110405 f4_ran=1659 CANDIDATES=1652"
+      ],
+      [
+        "hunt_inv4_H5.log",
+        "DONE H=5 min_H=5 a0=[0,5] min_md=0 p_f4=1000003 time=37.6412s"
+      ],
+      [
+        "hunt_inv4_H5.log",
+        "total_prim=619696 canon_orbits=275514 rank_hist=[0,0,0,12,275502] rank_drop=12 md_rej=0 real_rej=5203 mac_rej=268249 f4_ran=2050 CANDIDATES=2048"
+      ],
+      [
+        "hunt_inv4_H6a.log",
+        "DONE H=6 min_H=6 a0=[0,1] min_md=0 p_f4=1000003 time=22.2909s"
+      ],
+      [
+        "hunt_inv4_H6a.log",
+        "total_prim=307202 canon_orbits=158079 rank_hist=[0,0,0,6,158073] rank_drop=6 md_rej=0 real_rej=702 mac_rej=156471 f4_ran=900 CANDIDATES=899"
+      ],
+      [
+        "hunt_inv4_H6b.log",
+        "DONE H=6 min_H=6 a0=[2,6] min_md=0 p_f4=1000003 time=66.0451s"
+      ],
+      [
+        "hunt_inv4_H6b.log",
+        "total_prim=1162326 canon_orbits=496872 rank_hist=[0,0,0,5,496867] rank_drop=5 md_rej=0 real_rej=11357 mac_rej=483555 f4_ran=1955 CANDIDATES=1951"
+      ]
+    ],
+    "num_candidates": 6550,
+    "num_rank_drop": 49,
+    "unit_ideal": 0,
+    "zero_dim": 6529,
+    "pos_dim": 21,
+    "best_pos_dist": 6,
+    "rank_drop_solve_stats": {
+      "unit_ideal": 31,
+      "zero_dim": 16,
+      "pos_dim": 2
+    },
+    "exact_Q_hits": 6148,
+    "unique_proj_pts": 6148,
+    "unique_g32_orbits": 2966,
+    "dist_histogram": {
+      "2": 24,
+      "3": 808,
+      "4": 2348,
+      "5": 2422,
+      "6": 496,
+      "7": 6,
+      "8": 42,
+      "10": 2
+    },
+    "best_dist_Q": 10,
+    "in_latin_8": 4363,
+    "in_Upi_120": 6148,
+    "in_both_latin_and_Upi": 4363,
+    "strictly_outside_latin_union_Upi": 0,
+    "dist25_verified": []
+  },
+  "elapsed_s": 1.96
+}

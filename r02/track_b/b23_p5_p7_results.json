@@ -1,0 +1,80 @@
+[
+  {
+    "p": 5,
+    "max_k": 9,
+    "final_modulus": 1953125,
+    "max_d_mod_pk": 25,
+    "d25_checks": 91,
+    "total_lll_calls": 91,
+    "exact_d25": 0,
+    "best_overall": {
+      "t": [
+        -36,
+        -41,
+        55,
+        120,
+        -18,
+        155,
+        170,
+        84,
+        -141,
+        -221,
+        -53,
+        -245,
+        -16,
+        0
+      ],
+      "distinct": 25,
+      "s1_matches": 12,
+      "s2_matches": 2,
+      "total_matches": 14,
+      "norm": 460,
+      "max_abs": 314,
+      "max_q_res": 58125,
+      "exact_zero": false,
+      "depth": 4,
+      "modulus": 625,
+      "r_pow": 1
+    },
+    "elapsed_sec": 1.726
+  },
+  {
+    "p": 7,
+    "max_k": 8,
+    "final_modulus": 5764801,
+    "max_d_mod_pk": 25,
+    "d25_checks": 64,
+    "total_lll_calls": 64,
+    "exact_d25": 0,
+    "best_overall": {
+      "t": [
+        -193,
+        213,
+        665,
+        100,
+        -220,
+        -196,
+        -684,
+        -30,
+        -39,
+        1146,
+        99,
+        -854,
+        395,
+        -294
+      ],
+      "distinct": 25,
+      "s1_matches": 12,
+      "s2_matches": 2,
+      "total_matches": 14,
+      "norm": 1840,
+      "max_abs": 4240,
+      "max_q_res": 10569202,
+      "exact_zero": false,
+      "depth": 4,
+      "modulus": 2401,
+      "r_pow": 1
+    },
+    "elapsed_sec": 1.317
+  }
+]

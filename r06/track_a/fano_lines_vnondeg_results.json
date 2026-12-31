@@ -1,0 +1,1366 @@
+{
+  "p": 1000003,
+  "num_vnondeg_points_tested": 9,
+  "vnondeg_points": [
+    {
+      "label": "V5_14D_t0_pt8",
+      "distinct": 25,
+      "jrank_v0": 10,
+      "tan_dim": 4,
+      "tan_in_V5": false,
+      "P14_proj": [
+        1,
+        184476,
+        402796,
+        778706,
+        134945,
+        975921,
+        334722,
+        80851,
+        601632,
+        972394,
+        627349,
+        738074,
+        502714,
+        101646
+      ],
+      "line_monomial_rank": 6,
+      "line_hom_hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          -6,
+          8,
+          -3
+        ],
+        "reduced_numerator": [
+          1,
+          3
+        ],
+        "affine_dim": 0,
+        "proj_dim": -1,
+        "degree": 4,
+        "hilbert_poly_at_0": 0,
+        "arith_genus_if_curve": null
+      },
+      "line_charts": {
+        "c1_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0,
+              0
+            ]
+          ],
+          "nvars": 2
+        },
+        "c2_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0
+            ]
+          ],
+          "nvars": 1
+        },
+        "c3_eq_1": {
+          "unit_ideal": true,
+          "nvars": 0
+        }
+      },
+      "has_any_line_over_Fbar": false,
+      "conic_charts": {
+        "c1_eq_1": {
+          "nvars": 6,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0085
+        },
+        "c2_eq_1": {
+          "nvars": 5,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0059
+        },
+        "c3_eq_1": {
+          "nvars": 4,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0037
+        }
+      },
+      "has_any_conic_over_Fbar": false
+    },
+    {
+      "label": "9plus5_t0_pt0",
+      "distinct": 25,
+      "jrank_v0": 10,
+      "tan_dim": 4,
+      "tan_in_V5": false,
+      "P14_proj": [
+        1,
+        687231,
+        383596,
+        140505,
+        140426,
+        286690,
+        835788,
+        720037,
+        415899,
+        244520,
+        906648,
+        498609,
+        851970,
+        397061
+      ],
+      "line_monomial_rank": 6,
+      "line_hom_hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          -6,
+          8,
+          -3
+        ],
+        "reduced_numerator": [
+          1,
+          3
+        ],
+        "affine_dim": 0,
+        "proj_dim": -1,
+        "degree": 4,
+        "hilbert_poly_at_0": 0,
+        "arith_genus_if_curve": null
+      },
+      "line_charts": {
+        "c1_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0,
+              0
+            ]
+          ],
+          "nvars": 2
+        },
+        "c2_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0
+            ]
+          ],
+          "nvars": 1
+        },
+        "c3_eq_1": {
+          "unit_ideal": true,
+          "nvars": 0
+        }
+      },
+      "has_any_line_over_Fbar": false,
+      "conic_charts": {
+        "c1_eq_1": {
+          "nvars": 6,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0084
+        },
+        "c2_eq_1": {
+          "nvars": 5,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0062
+        },
+        "c3_eq_1": {
+          "nvars": 4,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0037
+        }
+      },
+      "has_any_conic_over_Fbar": false
+    },
+    {
+      "label": "9plus5_t1_pt1",
+      "distinct": 25,
+      "jrank_v0": 10,
+      "tan_dim": 4,
+      "tan_in_V5": false,
+      "P14_proj": [
+        1,
+        60998,
+        61886,
+        427163,
+        262650,
+        572329,
+        215179,
+        290175,
+        881359,
+        972232,
+        583020,
+        859838,
+        596395,
+        989041
+      ],
+      "line_monomial_rank": 6,
+      "line_hom_hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          -6,
+          8,
+          -3
+        ],
+        "reduced_numerator": [
+          1,
+          3
+        ],
+        "affine_dim": 0,
+        "proj_dim": -1,
+        "degree": 4,
+        "hilbert_poly_at_0": 0,
+        "arith_genus_if_curve": null
+      },
+      "line_charts": {
+        "c1_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0,
+              0
+            ]
+          ],
+          "nvars": 2
+        },
+        "c2_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0
+            ]
+          ],
+          "nvars": 1
+        },
+        "c3_eq_1": {
+          "unit_ideal": true,
+          "nvars": 0
+        }
+      },
+      "has_any_line_over_Fbar": false,
+      "conic_charts": {
+        "c1_eq_1": {
+          "nvars": 6,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0083
+        },
+        "c2_eq_1": {
+          "nvars": 5,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0057
+        },
+        "c3_eq_1": {
+          "nvars": 4,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0035
+        }
+      },
+      "has_any_conic_over_Fbar": false
+    },
+    {
+      "label": "9plus5_t2_pt1",
+      "distinct": 25,
+      "jrank_v0": 10,
+      "tan_dim": 4,
+      "tan_in_V5": false,
+      "P14_proj": [
+        1,
+        352633,
+        386341,
+        101642,
+        10426,
+        854752,
+        367965,
+        762387,
+        763914,
+        416553,
+        958553,
+        312470,
+        895716,
+        971687
+      ],
+      "line_monomial_rank": 6,
+      "line_hom_hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          -6,
+          8,
+          -3
+        ],
+        "reduced_numerator": [
+          1,
+          3
+        ],
+        "affine_dim": 0,
+        "proj_dim": -1,
+        "degree": 4,
+        "hilbert_poly_at_0": 0,
+        "arith_genus_if_curve": null
+      },
+      "line_charts": {
+        "c1_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0,
+              0
+            ]
+          ],
+          "nvars": 2
+        },
+        "c2_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0
+            ]
+          ],
+          "nvars": 1
+        },
+        "c3_eq_1": {
+          "unit_ideal": true,
+          "nvars": 0
+        }
+      },
+      "has_any_line_over_Fbar": false,
+      "conic_charts": {
+        "c1_eq_1": {
+          "nvars": 6,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0092
+        },
+        "c2_eq_1": {
+          "nvars": 5,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0056
+        },
+        "c3_eq_1": {
+          "nvars": 4,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0036
+        }
+      },
+      "has_any_conic_over_Fbar": false
+    },
+    {
+      "label": "9plus5_t4_pt0",
+      "distinct": 25,
+      "jrank_v0": 10,
+      "tan_dim": 4,
+      "tan_in_V5": false,
+      "P14_proj": [
+        1,
+        600844,
+        41914,
+        330589,
+        543543,
+        502125,
+        459765,
+        978700,
+        867983,
+        666697,
+        99283,
+        118716,
+        257188,
+        565034
+      ],
+      "line_monomial_rank": 6,
+      "line_hom_hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          -6,
+          8,
+          -3
+        ],
+        "reduced_numerator": [
+          1,
+          3
+        ],
+        "affine_dim": 0,
+        "proj_dim": -1,
+        "degree": 4,
+        "hilbert_poly_at_0": 0,
+        "arith_genus_if_curve": null
+      },
+      "line_charts": {
+        "c1_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0,
+              0
+            ]
+          ],
+          "nvars": 2
+        },
+        "c2_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0
+            ]
+          ],
+          "nvars": 1
+        },
+        "c3_eq_1": {
+          "unit_ideal": true,
+          "nvars": 0
+        }
+      },
+      "has_any_line_over_Fbar": false,
+      "conic_charts": {
+        "c1_eq_1": {
+          "nvars": 6,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0084
+        },
+        "c2_eq_1": {
+          "nvars": 5,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0053
+        },
+        "c3_eq_1": {
+          "nvars": 4,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0049
+        }
+      },
+      "has_any_conic_over_Fbar": false
+    },
+    {
+      "label": "9plus5_t8_pt2",
+      "distinct": 25,
+      "jrank_v0": 10,
+      "tan_dim": 4,
+      "tan_in_V5": false,
+      "P14_proj": [
+        1,
+        971469,
+        45646,
+        302281,
+        920861,
+        69881,
+        251917,
+        72976,
+        448350,
+        875244,
+        528526,
+        407257,
+        17993,
+        42618
+      ],
+      "line_monomial_rank": 6,
+      "line_hom_hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          -6,
+          8,
+          -3
+        ],
+        "reduced_numerator": [
+          1,
+          3
+        ],
+        "affine_dim": 0,
+        "proj_dim": -1,
+        "degree": 4,
+        "hilbert_poly_at_0": 0,
+        "arith_genus_if_curve": null
+      },
+      "line_charts": {
+        "c1_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0,
+              0
+            ]
+          ],
+          "nvars": 2
+        },
+        "c2_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0
+            ]
+          ],
+          "nvars": 1
+        },
+        "c3_eq_1": {
+          "unit_ideal": true,
+          "nvars": 0
+        }
+      },
+      "has_any_line_over_Fbar": false,
+      "conic_charts": {
+        "c1_eq_1": {
+          "nvars": 6,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0098
+        },
+        "c2_eq_1": {
+          "nvars": 5,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0055
+        },
+        "c3_eq_1": {
+          "nvars": 4,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0042
+        }
+      },
+      "has_any_conic_over_Fbar": false
+    },
+    {
+      "label": "9plus5_t12_pt1",
+      "distinct": 25,
+      "jrank_v0": 10,
+      "tan_dim": 4,
+      "tan_in_V5": false,
+      "P14_proj": [
+        1,
+        52996,
+        676491,
+        167735,
+        954269,
+        74674,
+        411627,
+        974168,
+        969314,
+        688149,
+        501601,
+        995474,
+        424563,
+        413587
+      ],
+      "line_monomial_rank": 6,
+      "line_hom_hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          -6,
+          8,
+          -3
+        ],
+        "reduced_numerator": [
+          1,
+          3
+        ],
+        "affine_dim": 0,
+        "proj_dim": -1,
+        "degree": 4,
+        "hilbert_poly_at_0": 0,
+        "arith_genus_if_curve": null
+      },
+      "line_charts": {
+        "c1_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0,
+              0
+            ]
+          ],
+          "nvars": 2
+        },
+        "c2_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0
+            ]
+          ],
+          "nvars": 1
+        },
+        "c3_eq_1": {
+          "unit_ideal": true,
+          "nvars": 0
+        }
+      },
+      "has_any_line_over_Fbar": false,
+      "conic_charts": {
+        "c1_eq_1": {
+          "nvars": 6,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0103
+        },
+        "c2_eq_1": {
+          "nvars": 5,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0074
+        },
+        "c3_eq_1": {
+          "nvars": 4,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0044
+        }
+      },
+      "has_any_conic_over_Fbar": false
+    },
+    {
+      "label": "9plus5_t14_pt0",
+      "distinct": 25,
+      "jrank_v0": 10,
+      "tan_dim": 4,
+      "tan_in_V5": false,
+      "P14_proj": [
+        1,
+        436626,
+        356728,
+        489886,
+        520335,
+        203880,
+        83269,
+        761671,
+        111767,
+        147085,
+        685111,
+        269889,
+        452349,
+        265074
+      ],
+      "line_monomial_rank": 6,
+      "line_hom_hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          -6,
+          8,
+          -3
+        ],
+        "reduced_numerator": [
+          1,
+          3
+        ],
+        "affine_dim": 0,
+        "proj_dim": -1,
+        "degree": 4,
+        "hilbert_poly_at_0": 0,
+        "arith_genus_if_curve": null
+      },
+      "line_charts": {
+        "c1_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0,
+              0
+            ]
+          ],
+          "nvars": 2
+        },
+        "c2_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0
+            ]
+          ],
+          "nvars": 1
+        },
+        "c3_eq_1": {
+          "unit_ideal": true,
+          "nvars": 0
+        }
+      },
+      "has_any_line_over_Fbar": false,
+      "conic_charts": {
+        "c1_eq_1": {
+          "nvars": 6,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.009
+        },
+        "c2_eq_1": {
+          "nvars": 5,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0053
+        },
+        "c3_eq_1": {
+          "nvars": 4,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0036
+        }
+      },
+      "has_any_conic_over_Fbar": false
+    },
+    {
+      "label": "9plus5_t20_pt0",
+      "distinct": 25,
+      "jrank_v0": 10,
+      "tan_dim": 4,
+      "tan_in_V5": false,
+      "P14_proj": [
+        1,
+        284059,
+        361648,
+        659667,
+        712221,
+        314830,
+        57654,
+        805549,
+        647481,
+        935,
+        511718,
+        57267,
+        453831,
+        378181
+      ],
+      "line_monomial_rank": 6,
+      "line_hom_hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          -6,
+          8,
+          -3
+        ],
+        "reduced_numerator": [
+          1,
+          3
+        ],
+        "affine_dim": 0,
+        "proj_dim": -1,
+        "degree": 4,
+        "hilbert_poly_at_0": 0,
+        "arith_genus_if_curve": null
+      },
+      "line_charts": {
+        "c1_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0,
+              0
+            ]
+          ],
+          "nvars": 2
+        },
+        "c2_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0
+            ]
+          ],
+          "nvars": 1
+        },
+        "c3_eq_1": {
+          "unit_ideal": true,
+          "nvars": 0
+        }
+      },
+      "has_any_line_over_Fbar": false,
+      "conic_charts": {
+        "c1_eq_1": {
+          "nvars": 6,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0087
+        },
+        "c2_eq_1": {
+          "nvars": 5,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0056
+        },
+        "c3_eq_1": {
+          "nvars": 4,
+          "num_eqs": 20,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0047
+        }
+      },
+      "has_any_conic_over_Fbar": false
+    }
+  ],
+  "special_points_D15_D12": [
+    {
+      "name": "D15",
+      "distinct_Q": 15,
+      "jrank_Q": 10,
+      "tan_dim_Q": 4,
+      "line_monomial_rank_Q": 5,
+      "line_deg3_macaulay_rank_Q": 10,
+      "P14_Q": [
+        "-5/2",
+        "17",
+        "9/2",
+        "-5/2",
+        "-8",
+        "-5",
+        "13",
+        "7/2",
+        "13",
+        "-7",
+        "1",
+        "-16",
+        "-1",
+        "3"
+      ],
+      "label": "D15",
+      "distinct": 15,
+      "jrank_v0": 10,
+      "tan_dim": 4,
+      "tan_in_V5": false,
+      "P14_proj": [
+        1,
+        599995,
+        600000,
+        1,
+        600005,
+        2,
+        399996,
+        800001,
+        399996,
+        400004,
+        800002,
+        200007,
+        200001,
+        400000
+      ],
+      "line_monomial_rank": 5,
+      "line_hom_hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          -5,
+          5,
+          0,
+          -1
+        ],
+        "reduced_numerator": [
+          1,
+          3,
+          1
+        ],
+        "affine_dim": 0,
+        "proj_dim": -1,
+        "degree": 5,
+        "hilbert_poly_at_0": 0,
+        "arith_genus_if_curve": null
+      },
+      "line_charts": {
+        "c1_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0,
+              0
+            ]
+          ],
+          "nvars": 2
+        },
+        "c2_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0
+            ]
+          ],
+          "nvars": 1
+        },
+        "c3_eq_1": {
+          "unit_ideal": true,
+          "nvars": 0
+        }
+      },
+      "has_any_line_over_Fbar": false,
+      "conic_charts": {
+        "c1_eq_1": {
+          "nvars": 6,
+          "num_eqs": 18,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0127
+        },
+        "c2_eq_1": {
+          "nvars": 5,
+          "num_eqs": 18,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0055
+        },
+        "c3_eq_1": {
+          "nvars": 4,
+          "num_eqs": 18,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0036
+        }
+      },
+      "has_any_conic_over_Fbar": false
+    },
+    {
+      "name": "D12",
+      "distinct_Q": 12,
+      "jrank_Q": 10,
+      "tan_dim_Q": 4,
+      "line_monomial_rank_Q": 5,
+      "line_deg3_macaulay_rank_Q": 10,
+      "P14_Q": [
+        "-3/2",
+        "1",
+        "-1/2",
+        "-7/2",
+        "2",
+        "-7",
+        "4",
+        "-7/2",
+        "3",
+        "7",
+        "9",
+        "-1",
+        "-5",
+        "-4"
+      ],
+      "label": "D12",
+      "distinct": 12,
+      "jrank_v0": 10,
+      "tan_dim": 4,
+      "tan_in_V5": false,
+      "P14_proj": [
+        1,
+        666668,
+        666669,
+        666671,
+        333333,
+        333339,
+        666666,
+        666671,
+        1000001,
+        666664,
+        999997,
+        333335,
+        666672,
+        333337
+      ],
+      "line_monomial_rank": 5,
+      "line_hom_hilbert": {
+        "numerator_full": [
+          1,
+          0,
+          -5,
+          5,
+          0,
+          -1
+        ],
+        "reduced_numerator": [
+          1,
+          3,
+          1
+        ],
+        "affine_dim": 0,
+        "proj_dim": -1,
+        "degree": 5,
+        "hilbert_poly_at_0": 0,
+        "arith_genus_if_curve": null
+      },
+      "line_charts": {
+        "c1_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0,
+              0
+            ]
+          ],
+          "nvars": 2
+        },
+        "c2_eq_1": {
+          "unit_ideal": true,
+          "leads": [
+            [
+              0
+            ]
+          ],
+          "nvars": 1
+        },
+        "c3_eq_1": {
+          "unit_ideal": true,
+          "nvars": 0
+        }
+      },
+      "has_any_line_over_Fbar": false,
+      "conic_charts": {
+        "c1_eq_1": {
+          "nvars": 6,
+          "num_eqs": 18,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0113
+        },
+        "c2_eq_1": {
+          "nvars": 5,
+          "num_eqs": 18,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0047
+        },
+        "c3_eq_1": {
+          "nvars": 4,
+          "num_eqs": 18,
+          "unit_ideal": true,
+          "hilbert": null,
+          "leads": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "time_s": 0.0037
+        }
+      },
+      "has_any_conic_over_Fbar": false
+    }
+  ],
+  "total_time_s": 87.4
+}

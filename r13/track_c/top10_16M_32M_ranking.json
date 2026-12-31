@@ -1,0 +1,32 @@
+{
+  "s2_lo": 16000002,
+  "s2_hi": 32000000,
+  "even_total": 8000000,
+  "filtered_mod50_10_40": 640000,
+  "viable_total": 7360000,
+  "sieve_time_sec": 7.71652,
+  "raw_top10": [
+    {"rank": 1, "s2": 31917226, "s2_mod_50": 26, "mod50_empty": false, "r_a4": 568512000, "pred_tuples": 4737600},
+    {"rank": 2, "s2": 31967386, "s2_mod_50": 36, "mod50_empty": false, "r_a4": 568166400, "pred_tuples": 4734720},
+    {"rank": 3, "s2": 31785974, "s2_mod_50": 24, "mod50_empty": false, "r_a4": 566899200, "pred_tuples": 4724160},
+    {"rank": 4, "s2": 31189906, "s2_mod_50": 6, "mod50_empty": false, "r_a4": 566784000, "pred_tuples": 4723200},
+    {"rank": 5, "s2": 31723274, "s2_mod_50": 24, "mod50_empty": false, "r_a4": 565056000, "pred_tuples": 4708800},
+    {"rank": 6, "s2": 31996646, "s2_mod_50": 46, "mod50_empty": false, "r_a4": 564278400, "pred_tuples": 4702320},
+    {"rank": 7, "s2": 31708226, "s2_mod_50": 26, "mod50_empty": false, "r_a4": 563558400, "pred_tuples": 4696320},
+    {"rank": 8, "s2": 31796006, "s2_mod_50": 6, "mod50_empty": false, "r_a4": 562464000, "pred_tuples": 4687200},
+    {"rank": 9, "s2": 31578646, "s2_mod_50": 46, "mod50_empty": false, "r_a4": 561254400, "pred_tuples": 4677120},
+    {"rank": 10, "s2": 31986614, "s2_mod_50": 14, "mod50_empty": false, "r_a4": 559872000, "pred_tuples": 4665600}
+  ],
+  "viable_top10": [
+    {"rank": 1, "s2": 31917226, "s2_mod_50": 26, "r_a4": 568512000, "pred_tuples": 4737600},
+    {"rank": 2, "s2": 31967386, "s2_mod_50": 36, "r_a4": 568166400, "pred_tuples": 4734720},
+    {"rank": 3, "s2": 31785974, "s2_mod_50": 24, "r_a4": 566899200, "pred_tuples": 4724160},
+    {"rank": 4, "s2": 31189906, "s2_mod_50": 6, "r_a4": 566784000, "pred_tuples": 4723200},
+    {"rank": 5, "s2": 31723274, "s2_mod_50": 24, "r_a4": 565056000, "pred_tuples": 4708800},
+    {"rank": 6, "s2": 31996646, "s2_mod_50": 46, "r_a4": 564278400, "pred_tuples": 4702320},
+    {"rank": 7, "s2": 31708226, "s2_mod_50": 26, "r_a4": 563558400, "pred_tuples": 4696320},
+    {"rank": 8, "s2": 31796006, "s2_mod_50": 6, "r_a4": 562464000, "pred_tuples": 4687200},
+    {"rank": 9, "s2": 31578646, "s2_mod_50": 46, "r_a4": 561254400, "pred_tuples": 4677120},
+    {"rank": 10, "s2": 31986614, "s2_mod_50": 14, "r_a4": 559872000, "pred_tuples": 4665600}
+  ]
+}
