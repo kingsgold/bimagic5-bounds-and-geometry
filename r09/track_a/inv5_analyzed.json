@@ -1,0 +1,1287 @@
+{
+  "logs": [
+    "r09/track_a/hunt_inv5_A_H04.log",
+    "r09/track_a/hunt_inv5_A_H5.log",
+    "r09/track_a/hunt_inv5_B_H04.log",
+    "r09/track_a/hunt_inv5_B_H5.log"
+  ],
+  "done_summaries": [
+    [
+      "hunt_inv5_A_H04.log",
+      "DONE dir=A H=4 min_H=0 x0=[0,4] time=4.07347s"
+    ],
+    [
+      "hunt_inv5_A_H04.log",
+      "total_prim=2351329 canon_orbits=1221878 rank_hist=[0,0,1,11,1218,1220648] rank_drop=1230 rkC4_p1_rej=1198738 rkC4_p2_rej=0 CANDIDATES=21910"
+    ],
+    [
+      "hunt_inv5_A_H5.log",
+      "DONE dir=A H=5 min_H=5 x0=[0,5] time=12.32s"
+    ],
+    [
+      "hunt_inv5_A_H5.log",
+      "total_prim=7351008 canon_orbits=3815734 rank_hist=[0,0,0,2,973,3814759] rank_drop=975 rkC4_p1_rej=3774787 rkC4_p2_rej=0 CANDIDATES=39972"
+    ],
+    [
+      "hunt_inv5_B_H04.log",
+      "DONE dir=B H=4 min_H=0 x0=[0,4] time=3.94277s"
+    ],
+    [
+      "hunt_inv5_B_H04.log",
+      "total_prim=2351329 canon_orbits=1057258 rank_hist=[0,0,1,47,3308,1053902] rank_drop=3356 rkC4_p1_rej=1035161 rkC4_p2_rej=0 CANDIDATES=18741"
+    ],
+    [
+      "hunt_inv5_B_H5.log",
+      "DONE dir=B H=5 min_H=5 x0=[0,5] time=11.8732s"
+    ],
+    [
+      "hunt_inv5_B_H5.log",
+      "total_prim=7351008 canon_orbits=3311097 rank_hist=[0,0,0,28,4406,3306663] rank_drop=4434 rkC4_p1_rej=3273100 rkC4_p2_rej=0 CANDIDATES=33563"
+    ]
+  ],
+  "num_candidates": 114186,
+  "num_rank_drop": 9995,
+  "closed_form_stats": {
+    "rkC_3_closed_form": 113697,
+    "rkC3_rational_hit": 7398,
+    "exact_Q_hits": 15557,
+    "rkC_2_2var": 488,
+    "rkC3_not_on_conic": 53290,
+    "rkC3_u3_zero": 52986,
+    "rkC3_irrational": 23,
+    "rkC_1_2var": 1
+  },
+  "rd_and_rkC_le2_stats": {
+    "rkC2_zero_dim": 356,
+    "rkC2_pos_dim": 35,
+    "rkC2_unit": 97,
+    "rkC1_pos_dim": 1,
+    "RD_rk4_unit": 2734,
+    "RD_rk4_zero_dim": 6881,
+    "RD_rk4_pos_dim": 290,
+    "RD_rk3_unit": 9,
+    "RD_rk3_zero_dim": 58,
+    "RD_rk3_pos_dim": 21,
+    "RD_rk2_pos_dim": 2
+  },
+  "rd_nonunit_details_sample": [
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        1,
+        -4,
+        1,
+        -1,
+        -3,
+        -1,
+        3
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        1,
+        -1,
+        1,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        1,
+        0,
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        1,
+        1,
+        1,
+        -1,
+        2,
+        -1,
+        -2
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        1,
+        2,
+        1,
+        -1,
+        3,
+        -1,
+        -3
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        1,
+        3,
+        1,
+        -1,
+        4,
+        -1,
+        -4
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        2,
+        -4,
+        1,
+        -1,
+        -3,
+        -1,
+        3
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        2,
+        0,
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        2,
+        1,
+        2,
+        -2,
+        3,
+        -2,
+        -3
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        3,
+        -2,
+        3,
+        -3,
+        1,
+        -3,
+        -1
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        3,
+        -1,
+        -1,
+        1,
+        -2,
+        1,
+        2
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        3,
+        -1,
+        3,
+        -3,
+        2,
+        -3,
+        -2
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        3,
+        1,
+        -2,
+        2,
+        -1,
+        2,
+        1
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        3,
+        1,
+        3,
+        -3,
+        4,
+        -3,
+        -4
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        4,
+        -3,
+        4,
+        -4,
+        1,
+        -4,
+        -1
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        4,
+        -2,
+        -1,
+        1,
+        -3,
+        1,
+        3
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        4,
+        -1,
+        4,
+        -4,
+        3,
+        -4,
+        -3
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        4,
+        2,
+        -3,
+        3,
+        -1,
+        3,
+        1
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H5.log",
+      "dir": "A",
+      "X": [
+        1,
+        -5,
+        1,
+        -1,
+        -4,
+        -1,
+        4
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H5.log",
+      "dir": "A",
+      "X": [
+        1,
+        4,
+        1,
+        -1,
+        5,
+        -1,
+        -5
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H5.log",
+      "dir": "A",
+      "X": [
+        2,
+        3,
+        2,
+        -2,
+        5,
+        -2,
+        -5
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H5.log",
+      "dir": "A",
+      "X": [
+        3,
+        -5,
+        1,
+        -1,
+        -4,
+        -1,
+        4
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H5.log",
+      "dir": "A",
+      "X": [
+        3,
+        2,
+        3,
+        -3,
+        5,
+        -3,
+        -5
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H5.log",
+      "dir": "A",
+      "X": [
+        4,
+        1,
+        4,
+        -4,
+        5,
+        -4,
+        -5
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H5.log",
+      "dir": "A",
+      "X": [
+        5,
+        -4,
+        5,
+        -5,
+        1,
+        -5,
+        -1
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H5.log",
+      "dir": "A",
+      "X": [
+        5,
+        -3,
+        -1,
+        1,
+        -4,
+        1,
+        4
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H5.log",
+      "dir": "A",
+      "X": [
+        5,
+        -3,
+        5,
+        -5,
+        2,
+        -5,
+        -2
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H5.log",
+      "dir": "A",
+      "X": [
+        5,
+        -2,
+        5,
+        -5,
+        3,
+        -5,
+        -3
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H5.log",
+      "dir": "A",
+      "X": [
+        5,
+        -1,
+        -2,
+        2,
+        -3,
+        2,
+        3
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H5.log",
+      "dir": "A",
+      "X": [
+        5,
+        -1,
+        5,
+        -5,
+        4,
+        -5,
+        -4
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H5.log",
+      "dir": "A",
+      "X": [
+        5,
+        1,
+        -3,
+        3,
+        -2,
+        3,
+        2
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H5.log",
+      "dir": "A",
+      "X": [
+        5,
+        3,
+        -4,
+        4,
+        -1,
+        4,
+        1
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_B_H04.log",
+      "dir": "B",
+      "X": [
+        0,
+        1,
+        1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 1,
+      "slice_max_dist": 3
+    },
+    {
+      "kind": "rkC1",
+      "src": "hunt_inv5_B_H04.log",
+      "dir": "B",
+      "X": [
+        0,
+        2,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "type": "pos_dim",
+      "adim": 1,
+      "deg": 2,
+      "slice_max_dist": 5
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        1
+      ],
+      "type": "zero_dim",
+      "quot_dim": 2,
+      "q_hits": 2
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        1
+      ],
+      "type": "zero_dim",
+      "quot_dim": 4,
+      "q_hits": 2
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        1,
+        -1,
+        -1,
+        1,
+        0
+      ],
+      "type": "zero_dim",
+      "quot_dim": 4,
+      "q_hits": 3
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        2,
+        -1,
+        1,
+        -2,
+        3
+      ],
+      "type": "zero_dim",
+      "quot_dim": 4,
+      "q_hits": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        2,
+        1,
+        -1,
+        -2,
+        1
+      ],
+      "type": "zero_dim",
+      "quot_dim": 4,
+      "q_hits": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        1,
+        -3,
+        -1,
+        2,
+        3,
+        -2
+      ],
+      "type": "zero_dim",
+      "quot_dim": 4,
+      "q_hits": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        1,
+        -2,
+        -2,
+        3,
+        2,
+        -3
+      ],
+      "type": "zero_dim",
+      "quot_dim": 4,
+      "q_hits": 2
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        1,
+        -1,
+        0,
+        1,
+        1,
+        -1
+      ],
+      "type": "zero_dim",
+      "quot_dim": 4,
+      "q_hits": 2
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        1,
+        2,
+        -2,
+        0,
+        1,
+        1
+      ],
+      "type": "zero_dim",
+      "quot_dim": 4,
+      "q_hits": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        3,
+        -1
+      ],
+      "type": "zero_dim",
+      "quot_dim": 4,
+      "q_hits": 2
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        1,
+        3,
+        -3,
+        -1,
+        2,
+        1
+      ],
+      "type": "zero_dim",
+      "quot_dim": 4,
+      "q_hits": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        1,
+        3,
+        2,
+        -1,
+        -3,
+        1
+      ],
+      "type": "zero_dim",
+      "quot_dim": 4,
+      "q_hits": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        1,
+        4,
+        -4,
+        -2,
+        3,
+        1
+      ],
+      "type": "zero_dim",
+      "quot_dim": 4,
+      "q_hits": 4
+    },
+    {
+      "kind": "rkC2",
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        2,
+        -4,
+        -1,
+        3,
+        4,
+        -3
+      ],
+      "type": "zero_dim",
+      "quot_dim": 4,
+      "q_hits": 4
+    }
+  ],
+  "exact_hits_per_src": {
+    "hunt_inv5_A_H04.log": 3702,
+    "hunt_inv5_A_H5.log": 4385,
+    "hunt_inv5_B_H04.log": 3645,
+    "hunt_inv5_B_H5.log": 3825
+  },
+  "unique_proj_pts": 15482,
+  "unique_g32_orbits": 7942,
+  "dist_histogram": {
+    "2": 43,
+    "3": 1725,
+    "4": 5980,
+    "5": 6477,
+    "6": 1170,
+    "7": 91,
+    "8": 47,
+    "9": 10,
+    "10": 2,
+    "11": 4,
+    "13": 4,
+    "14": 4
+  },
+  "best_dist_Q": 14,
+  "in_latin_8": 12346,
+  "in_Upi_120": 12696,
+  "in_both_latin_and_Upi": 9485,
+  "strictly_outside_latin_union_Upi": 0,
+  "strictly_outside_samples": [],
+  "small_samples": [
+    {
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Y": [
+        "1",
+        "-1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0"
+      ],
+      "dist": 3,
+      "in_latin": true,
+      "in_Upi": true
+    },
+    {
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        1,
+        -4,
+        3,
+        -4
+      ],
+      "Y": [
+        "5",
+        "1",
+        "3",
+        "8",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 5,
+      "in_latin": true,
+      "in_Upi": false
+    },
+    {
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        1,
+        -3,
+        2,
+        -3
+      ],
+      "Y": [
+        "4",
+        "1",
+        "2",
+        "6",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 5,
+      "in_latin": true,
+      "in_Upi": false
+    },
+    {
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        1,
+        -2,
+        1,
+        -2
+      ],
+      "Y": [
+        "3",
+        "1",
+        "1",
+        "4",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 5,
+      "in_latin": true,
+      "in_Upi": false
+    },
+    {
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        -1
+      ],
+      "Y": [
+        "2",
+        "1",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 3,
+      "in_latin": true,
+      "in_Upi": true
+    },
+    {
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0
+      ],
+      "Y": [
+        "-1",
+        "-1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 3,
+      "in_latin": true,
+      "in_Upi": true
+    },
+    {
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        -2
+      ],
+      "Y": [
+        "3",
+        "1",
+        "3",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 3,
+      "in_latin": false,
+      "in_Upi": true
+    },
+    {
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "Y": [
+        "0",
+        "-2",
+        "0",
+        "-1",
+        "3",
+        "0",
+        "0"
+      ],
+      "dist": 3,
+      "in_latin": false,
+      "in_Upi": true
+    },
+    {
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        -2,
+        1
+      ],
+      "Y": [
+        "0",
+        "-1",
+        "2",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 3,
+      "in_latin": true,
+      "in_Upi": true
+    },
+    {
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        2,
+        -3,
+        1,
+        -3
+      ],
+      "Y": [
+        "5",
+        "2",
+        "1",
+        "6",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 5,
+      "in_latin": true,
+      "in_Upi": false
+    },
+    {
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        2,
+        -1,
+        -1,
+        -1
+      ],
+      "Y": [
+        "3",
+        "2",
+        "-1",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 5,
+      "in_latin": true,
+      "in_Upi": false
+    },
+    {
+      "src": "hunt_inv5_A_H04.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        3,
+        -4,
+        1,
+        -4
+      ],
+      "Y": [
+        "7",
+        "3",
+        "1",
+        "8",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 5,
+      "in_latin": true,
+      "in_Upi": false
+    }
+  ],
+  "dist25_verified": [],
+  "time_s": 152.22
+}

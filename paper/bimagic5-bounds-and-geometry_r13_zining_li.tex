@@ -1,0 +1,199 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{1.5em}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+
+\title{Certified Lower Bounds, $5$-Adic Obstructions, and Algebraic/Real Geometry of $5\times 5$ Bimagic Squares}
+\author{Zining Li\\\small Independent Researcher}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Whether a $5\times 5$ bimagic square of $25$ pairwise distinct positive integers exists remains open, listed as Enigma \#2 on \texttt{multimagie.com}. Across thirteen computational and algebraic rounds (\texttt{r01}--\texttt{r13}), we obtained zero $25$-distinct $24/24$ bimagic squares and zero $25$-distinct $23/24$ squares; global existence versus impossibility remains open. This paper records the bounds and geometric theorems distilled into a sanitized verification archive of $45$ manifest-verified source, script, and certificate files ($46$ files including \texttt{release\_manifest\_v1.0.0.json}). We report six main results relative to public literature checked as of December 31, 2026. First, over all residue classes $S_1 \bmod 5$, every $25$-distinct positive-integer $5\times 5$ bimagic square satisfies $S_2(A_{\mathrm{centered}}) \ge 375{,}000.8$ and $\max(A) \ge 561$, excluding $[1, 560]$; when $5 \mid S_1$, zero-sum squares satisfy $S_2 \ge 582{,}302$ and $\max|x_{ij}| \ge 348$, excluding $[-347, 347]$. Second, for $23/24$ squares, $[1, 167]$ is excluded unconditionally ($S_2 \ge 30{,}202$) and $[1, 235]$ is excluded when $5 \mid S_1$ ($S_2 \ge 62{,}002$). Third, even with repeated entries allowed outside $\mathrm{Latin}_8 \cup \bigcup_{\pi \in S_5} U_\pi$, any integral solution in $V_0(\mathbb{Z})$ with at least $16$ distinct entries requires $S_2 \ge 245{,}002$. Fourth, over $\mathbb{F}_{1000003}$ and $\mathbb{F}_{1000033}$, the zero-sum bimagic variety $\mathcal{V}_5 \subset \mathbb{P}^{13}$ has degree $1024 = 8\cdot 1 + 2\cdot 30 + 956$, and bounded-height searches across all five involution classes of $G_{32}$ yield $0/40{,}899$ rational points strictly outside $\mathrm{Latin}_8 \cup \bigcup_\pi U_\pi$. Fifth, deterministic $\mathbb{Z}/5^k\mathbb{Z}$ Smith normal form stratification closes $S_2 \equiv \{10, 15\} \pmod{25}$ over $\mathbb{Q}_5$ outside $\mathrm{Latin}_8 \cup U_{44} \cup U_{75}$. Sixth, the normal orthogonal locus $\mathcal{W}_{80} \subset O^-(\mathbf{1}_5^\perp)$ has degree $56$ in $\mathbb{P}^{13}$ with smooth hyperplane section $C_{56}$ of genus $61$, is locally soluble at all primes $p \le 29$, and contains real points certified by three $139$-digit witnesses ($\max|F_{11}| \le 2\times 10^{-139}$). No Lean $4$ formalization is included; exact C++20 exhaustors, finite-field Gr\"obner certificates, modular Hensel stratifications, and $160$-digit \texttt{Decimal} checks supply the evidence. The closest $25$-distinct near-miss attains $22/24$ matching lines with a $0.626\%$ relative diagonal gap.
+\end{abstract}
+
+\section{Introduction and Open Status}
+A $5\times 5$ integer matrix $A = (a_{ij})_{0\le i,j < 5}$ is \emph{bimagic} ($24/24$) if its $25$ entries are pairwise distinct and all $12$ lines (five rows, five columns, and two main diagonals) share a common linear sum $S_1$ and a common quadratic sum $S_2$. Positive-integer bimagic squares exist for orders $6$ and $7$ as well as all even orders $n \ge 6$ \cite{boyer_enigmas,boyer2005,keedwell2011,pan2021}, while recent constructions address general multimagic and parameterized pseudo-bimagic families \cite{flores2025,choudhry2026}. Order $5$ remains open.
+
+Across rounds \texttt{r01}--\texttt{r13}, we found zero $25$-distinct $24/24$ bimagic squares and zero $25$-distinct $23/24$ squares. Global existence versus impossibility for order $5$ remains open. We state all bound and structural claims relative to public literature checked on December 31, 2026 (\cite{boyer_enigmas} and the references cited below), and we include no Lean $4$ formalization. Instead, four distinct computational methods back our claims: (1) exact integer C++20 AVX2/BMI2 exhaustions, (2) finite-field Gr\"obner and Hilbert computations over $\mathbb{F}_{1000003}$ and $\mathbb{F}_{1000033}$, (3) deterministic $\mathbb{Z}/5^k\mathbb{Z}$ Smith normal form (SNF) Hensel stratification, and (4) $160$-digit \texttt{Decimal} certification of real numerical witnesses.
+
+\section{Shift-Scale Reduction and Exhaustive Lower Bounds}
+Write $\bar{a} = S_1/5$ and define $X = \pm(5A - S_1 J_5)$, where $J_5$ is the all-ones matrix. Adding a constant $c$ shifts $S_1$ by $5c$ and changes $S_2$ by a function of $S_1$ alone, so the transformation preserves pairwise distinctness and all $24$ magic-sum equations. The shifted matrix satisfies $S_1(X) = 0$, and choosing its sign places every entry in $x_{ij} \equiv r \pmod{5}$ for a unique $r \in \{0, 1, 2\}$. Setting $x_{ij} = 5k_{ij} + r$ reduces each line $L$ to
+\[
+\sum_{(i,j)\in L} k_{ij} = -r, \qquad \sum_{(i,j)\in L} k_{ij}^2 = K_2,
+\]
+with $S_2(X) = 25K_2 - 5r^2$ and centered quadratic sum $S_2(A_{\mathrm{centered}}) = S_2(X)/25 = K_2 - r^2/5$. Notice also that $25 \sum_{i,j} (a_{ij} - \bar{a})^2 = 5 S_2(X) = 125 S_2(A_{\mathrm{centered}})$. Any $25$ distinct integers in $[1, M]$ satisfy an exact upper bound on $25\sum (a_{ij}-\bar{a})^2$ attained by placing $k$ entries at the bottom of $[1, M]$ and $25-k$ at the top; comparing that maximum against the minimum unexhausted value of $5S_2(X)$ excludes $[1, M]$ unconditionally.
+
+\begin{theorem}[Certified Exhaustive Lower Bounds, \texttt{v1.0.0}]
+Under exact integer arithmetic, every $25$-distinct $5\times 5$ bimagic square satisfies the following bounds:
+\begin{enumerate}
+\item \textbf{Positive integers, all $S_1 \bmod 5$ ($24/24$):} $S_2(A_{\mathrm{centered}}) \ge 375{,}000.8$ and $\max(A) \ge 561$. No solution exists in $[1, 560]$. The maximum variance measure on $[1, 560]$ (at $k=12$) is $25\sum(a_{ij}-\bar{a})^2 = 46{,}770{,}100 < 46{,}875{,}100 = 25\cdot 1{,}875{,}004$, whereas $[1, 561]$ reaches $46{,}941{,}076$. Certifiers: \texttt{r13/track\_b/mod5\_exact\_v13.cpp} ($K_2 \le 374{,}999$ for $1\bmod 5$ and $K_2 \le 375{,}000$ for $2\bmod 5$; $18{,}300$ values in round \texttt{r13}, $3.206\times 10^9$ skeletons, $48$ post-skeleton nodes, $0$ solutions) together with \texttt{r13/track\_d/general\_s2\_fast\_v14.cpp} for $5 \mid S_1$.
+\item \textbf{Zero-sum $5 \mid S_1$ ($24/24$):} $S_2(X) \ge 582{,}302$ and $\max|x_{ij}| \ge 348$. No zero-sum solution exists in $[-347, 347]$. In round \texttt{r13}, \texttt{general\_s2\_fast\_v14.cpp} swept all $18{,}450$ even values in $[545{,}402, 582{,}300]$ ($760{,}716{,}836$ tuples, $5{,}132{,}459{,}266$ skeletons, $56$ nodes, $0$ solutions).
+\item \textbf{Near-miss $23/24$ squares:} Over all $S_1 \bmod 5$, no positive-integer $23/24$ square exists in $[1, 167]$ ($S_2(A_{\mathrm{centered}}) \ge 30{,}202$, $\max(A) \ge 168$, bottlenecked by $S_2 \ge 30{,}204.8$ for $r \in \{1,2\}$). When $5 \mid S_1$, no $23/24$ square exists in $[1, 235]$ ($S_2 \ge 62{,}002$; round \texttt{r13} tested $4{,}000$ even values in $[54{,}002, 62{,}000]$ with $725{,}691{,}932$ root nodes and $0$ hits). Certifier: \texttt{r08/track\_c/hunt\_23\_mod5\_v3.cpp}.
+\item \textbf{Repeated-entry threshold in $V_0(\mathbb{Z})$:} Outside the degenerate locus $\mathrm{Latin}_8 \cup \bigcup_{\pi \in S_5} U_\pi$, any exact $24/24$ integer matrix with at least $16$ distinct entries satisfies $S_2 \ge 245{,}002$. In round \texttt{r13}, \texttt{climb\_v0\_distinct\_v9.cpp} swept $17{,}500$ even values in $[210{,}002, 245{,}000]$ ($9{,}062{,}155{,}558$ skeletons, $4{,}411{,}286{,}362$ nodes, $0$ solutions).
+\end{enumerate}
+\end{theorem}
+
+Table~\ref{tab:bounds} collects the exhaustive bounds alongside targeted high-$S_2$ probes on $A_4$-richest viable targets in $[16\mathrm{M}, 32\mathrm{M}]$ (\texttt{general\_s2\_fast\_v13\_w160.cpp}) and our closest $25$-distinct near-miss.
+
+\begin{table}[h]
+\centering
+\caption{Certified \texttt{v1.0.0} bounds, high-$S_2$ probes, and best $25$-distinct near-miss.}
+\label{tab:bounds}
+\small
+\begin{tabular}{@{}p{4.3cm}p{5.5cm}p{4.7cm}@{}}
+\toprule
+Regime & Certified Outcome & Certificate File \\
+\midrule
+Positive $24/24$, all $S_1 \bmod 5$ & $[1, 560]$ empty; $S_2(A_{\mathrm{cent}}) \ge 375{,}000.8$ & \path{r13/track_b/unified_r13.json} \\
+Zero-sum $24/24$, $5 \mid S_1$ & $[-347, 347]$ empty; $S_2 \ge 582{,}302$ & \path{r13/track_d/frontier_r13.json} \\
+Positive $23/24$, all $S_1 \bmod 5$ & $[1, 167]$ empty; $S_2(A_{\mathrm{cent}}) \ge 30{,}202$ & \path{r08/track_c/hunt_23_unified.json} \\
+Positive $23/24$, $5 \mid S_1$ & $[1, 235]$ empty; $S_2 \ge 62{,}002$ & \path{r13/track_c/hunt_23_s5_62k.json} \\
+$V_0(\mathbb{Z})$, $\mathrm{dist} \ge 16$ & $S_2 \ge 245{,}002$ ($0$ non-deg.\ hits) & \path{r13/track_c/climb_v9_summary.json} \\
+Top-$10$ viable $[16\mathrm{M}, 32\mathrm{M}]$ & $0$ hits ($5.809\times 10^9$ skels, $0$ nodes) & \path{r13/track_c/top10_16M_32M.json} \\
+Best $25$-distinct near-miss & $22/24$, $0.626\%$ rel.\ diag.\ gap & \path{r05/track_c/best_22_m5551_6000.json} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The witness in \path{r05/track_c/best_22_m5551_6000.json} is the zero-sum matrix
+\[
+X_{22} = \begin{pmatrix}
+124 & 151 & -163 & 93 & -205 \\
+-31 & -180 & 223 & 121 & -133 \\
+219 & -103 & -4 & -215 & 103 \\
+-191 & 209 & 109 & -151 & 24 \\
+-121 & -77 & -165 & 152 & 211
+\end{pmatrix}.
+\]
+Its $25$ entries are distinct in $[-215, 223]$. All $12$ lines sum to $S_1 = 0$, all $5$ rows and $5$ columns have sum of squares $S_2 = 115{,}420$, and the two main diagonals give $115{,}114$ and $115{,}004$. The total relative diagonal defect is $(306 + 416)/115{,}420 = 722/115{,}420 \approx 0.626\%$. Shifting every entry by $+216$ lifts $X_{22}$ to $[1, 439]$ with $S_1 = 1080$ and $S_2 = 348{,}700$.
+
+This compact archive omits raw multi-gigabyte sweep logs from earlier rounds and retains the distilled certificate JSONs together with the five flagship C++20 source programs. Independent cold runs verify \texttt{--self-test} and bounded frontier micro-replays; reproducing the full multi-hour intervals requires running those same binaries across the full target ranges.
+
+\section{Projective Decomposition, $G_{32}$ Splits, and $5$-Adic Closure}
+Over $\mathbb{Q}$, the zero-sum magic-square space $V_0 \subset \mathbb{Q}^{25}$ has dimension $14$. We compute a saturated unimodular $\mathbb{Z}$-basis $B_{14}$ via Hermite normal form and LLL reduction \cite{lll1982}. Equating the quadratic sums of all $12$ lines gives $11$ homogeneous quadrics $Q_L - Q_{R_0} = 0$. The identity $\sum_{r=0}^4 Q_{R_r} = \sum_{i,j} x_{ij}^2 = \sum_{c=0}^4 Q_{C_c}$ leaves $10$ linearly independent quadrics, which cut out a projective threefold $\mathcal{V}_5 \subset \mathbb{P}^{13}$ of codimension $10$ and dimension $3$. Using F4 and FGLM basis changes \cite{faugere1999,fglm1993,cox2015} over both $\mathbb{F}_{1000003}$ and $\mathbb{F}_{1000033}$, we obtain:
+\begin{itemize}
+\item \textbf{Degree decomposition:} $\deg(\mathcal{V}_5) = 1024 = 8\cdot 1 + 2\cdot 30 + 956$ (\path{r05/track_d/v5_p4_degree_results.json}). The known degenerate components are $8$ doubly-diagonal Latin $\mathbb{P}^3$ components ($\mathrm{dist} \le 5$) and two degree-$30$ irreducible components inside the $9$-dimensional permuted-symmetric subspaces $U_{44}$ ($\pi = [1,4,2,0,3]$) and $U_{75}$ ($\pi = [3,0,2,4,1]$), leaving a residual component $\mathcal{V}_{\mathrm{nondeg}}$ of degree $956$.
+\item \textbf{Hyperplane section genus:} Over both primes (\path{r06/track_d/vnondeg_geometry_results.json}), a generic linear curve section $C_{1024}$ has arithmetic genus $p_a(C_{1024}) = 4097$, and the degree-$30$ section $C_{30}$ has $p_a(C_{30}) = 41$. Subtracting cross-intersection drops yields $p_a(C_{956}) = 3639$ and geometric genus upper bound $3627$ after accounting for $12$ four-branch nodes.
+\item \textbf{Involution splits of $G_{32}$:} The grid symmetry group $G_{32}$ of order $32$ has five involution conjugacy classes, producing eigenspace decompositions $9+5$ (\texttt{r05}), $6+8$ centrosymmetric/skew (\texttt{r06}), $8+6$ transpose (\texttt{r07}), ring-swap $\mathrm{inv}_4$ (\texttt{r08}), and $\mathrm{inv}_5$ (\texttt{r09}--\texttt{r10}). Exhaustive bounded-height searches ($H \le 6$ for $\mathrm{inv}_4$ and $\mathrm{inv}_5$) reconstructed $7{,}648 + 6{,}148 + 15{,}557 + 11{,}546 = 40{,}899$ exact rational points on $\mathcal{V}_5(\mathbb{Q})$. Zero of these $40{,}899$ points lie outside $\mathrm{Latin}_8 \cup \bigcup_{\pi \in S_5} U_\pi$.
+\item \textbf{Local $5$-adic closure:} Deterministic $\mathbb{Z}/5^k\mathbb{Z}$ SNF Hensel stratification (\path{r10/track_a/p5_mod25_complete_proof.json}) classifies all $S_2 \equiv \{10, 15\} \pmod{25}$ orbits through $k=5$. It records $0$ unclosed non-singular orbits, $0$ unclosed orbits outside $\mathrm{Latin}_8 \cup U_{44} \cup U_{75}$ at $k=5$, and no counterexample. Every surviving neighborhood at $k=4$ lies inside the singular locus of $\mathrm{Latin}_8 \cup U_{44} \cup U_{75}$.
+\end{itemize}
+
+\section{Normal Orthogonal Locus $\mathcal{W}_{80}$ and Rank-$3$ Surface $\mathcal{V}_{\mathrm{rk3}}$}
+Intersecting $\mathcal{V}_5$ with the normality equations $XX^T = X^T X$ defines a projective surface $\mathcal{N}_5$ (\path{r10/track_a/normal_subvariety.json}). Over both $\mathbb{F}_{1000003}$ and $\mathbb{F}_{1000033}$, $\deg(\mathcal{N}_5) = 180 = 20 + 160$, splitting into symmetric matrices ($V_{\mathrm{sym}} \cap \mathcal{V}_5$, degree $20$) and scaled orthogonal matrices on $\mathbf{1}_5^\perp$ ($O(\mathbf{1}_5^\perp) \cap \mathcal{V}_5$, degree $160$).
+
+\begin{proposition}[Orthogonal Splitting and Local/Real Solubility of $\mathcal{W}_{80}$]
+Over $\mathbb{F}_{1000003}$ and $\mathbb{F}_{1000033}$, the orthogonal surface decomposes by determinant sign on $\mathbf{1}_5^\perp$ as
+\[
+160 = 80\,(O^+) + 80\,(O^-) = (32 + 48) + (8 + 16 + 56),
+\]
+where the $O^-$ summand separates into $4$ Latin components (degree $8$), strict $U_{44} \cup U_{75}$ intersections (degree $16$), and the non-degenerate image $\varphi(\mathcal{W}_{80}) \subset \mathbb{P}^{13}$ of degree $56$ (\path{r11/track_a/operp_decomp.json}).
+\end{proposition}
+
+The following certificates establish the geometry and local solubility of $\mathcal{W}_{80}$:
+\begin{enumerate}
+\item \textbf{Smooth hyperplane section:} Over both $\mathbb{F}_{1000003}$ and $\mathbb{F}_{1000033}$ (\path{r12/track_a/w80_geometry.json}), the curve section $C_{56} = \varphi(\mathcal{W}_{80}) \cap H \subset \mathbb{P}^{12}$ is smooth of arithmetic and geometric genus $p_a(C_{56}) = 61$. Testing $8$ smooth $\mathrm{dist}=25$ points over $\mathbb{F}_{1000003}$ finds zero Fano lines and zero conics on $\mathcal{W}_{80}$ through those points.
+\item \textbf{Rational eigenvector search:} Pairing $1{,}733{,}326$ orthogonal primitive integer vectors $(v_+, v_-) \in \mathbf{1}_5^\perp(\mathbb{Z})$ with height $H \le 100$ checks $3{,}466{,}652$ matrices reaching $S_2 \le 3.068\times 10^{16}$ (\path{r12/track_a/w80_eigenvector_hunt.json}). This yields $9{,}996$ exact $24/24$ squares ($3{,}356$ of type $(2,2,1)$ and $6{,}640$ non-$(2,2,1)$), zero at $\mathrm{dist}=25$, and $9{,}296$ near-misses of score $22/24$ at $\mathrm{dist}=25$ (best relative gap $0.810\%$).
+\item \textbf{Local $p$-adic solubility:} Following Hasse--Minkowski \cite{serre1973}, $O^-(\mathbf{1}_5^\perp)$ imposes $(m, 5)_p = +1$ at every prime $p$. Exhaustive modular checks and Hensel lifting (\path{r11/track_a/operp_w80_audit.json}) produce $37$ smooth $\mathrm{dist}=25$ witnesses outside $\mathrm{Latin}_8 \cup \bigcup_\pi U_\pi$ across all $10$ primes $p \in \{2, 3, 5, 7, 11, 13, 17, 19, 23, 29\}$. Thus $\mathcal{W}_{80}(\mathbb{Q}_p)$ has no local obstruction for $p \le 29$.
+\item \textbf{Real non-emptiness:} Multi-start Levenberg--Marquardt optimization from $20{,}000$ starts (\path{r13/track_a/w80_real_audit.json}) converges on all $20{,}000$ trials and finds $8{,}917$ smooth $\mathrm{dist}=25$ points on $\mathcal{W}_{80}(\mathbb{R})$. We polish three witnesses to $139$ decimal digits with residual $\max|F_{11}| \le 2\times 10^{-139}$ and negative determinant on $\mathbf{1}_5^\perp$. Independent $160$-digit \texttt{Decimal} verification confirms both residuals and orthogonality conditions.
+\end{enumerate}
+
+We examine the rank-$3$ surface $\mathcal{V}_{\mathrm{rk3}}$ (\path{r11/track_a/rank3_audit.json}). Over both $\mathbb{F}_{1000003}$ and $\mathbb{F}_{1000033}$, $\mathcal{V}_{\mathrm{rk3}}$ decomposes as a complete intersection of degree $4096 = 32 + 120 + 120 + 3824$ (Latin, strict $U_{44}$, strict $U_{75}$, and non-degenerate residual), with $22$ certified local witnesses showing $\mathcal{V}_{\mathrm{rk3}}(\mathbb{Q}_p)$ is non-empty for all $p \in \{2, 3, 5, 7\}$. Exhausting all $1{,}089$ canonical primitive right-nullvector orbits $v \in [-6, 6]^5$ with $\sum v_i = 0$ (\path{r13/track_a/rank3_nullvec_hunt.json}) yields $65$ non-empty ideals and $4$ degree-$1$ points over $\mathbb{F}_{1000003}$ outside $\mathrm{Latin}_8 \cup \bigcup_\pi U_\pi$ at $\mathrm{dist} = 20$, but zero $\mathrm{dist} = 25$ rational solutions. A free-$S_2$ direct $\mathbb{Z}^{14}$ simulated-annealing search (\path{r13/track_a/direct_14d_search.json}) ran $3{,}251$ starts ($412{,}004{,}070$ evaluations), reaching best $\mathrm{dist} = 25$ score $17/24$ with zero $18/24$ or higher hits.
+
+\section{Cold Verification and Negative Controls}
+The companion verification archive contains $45$ tracked files (plus \texttt{release\_manifest\_v1.0.0.json}, totaling $46$ files) using relative paths only. Running
+\begin{verbatim}
+env -i PATH="/usr/bin:/bin" OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+  PYTHONDONTWRITEBYTECODE=1 sh reproduce_all.sh
+\end{verbatim}
+executes \texttt{verify\_all.py} in five stages:
+\begin{enumerate}
+\item Runs \texttt{verify.py --self-test} and checks \texttt{SELF\_TEST\_PASS}.
+\item Runs \texttt{tools/verify\_manifest.py --verify} to check exact byte sizes and SHA-256 digests of all $45$ tracked files, then cross-checks every bound and algebraic count in Sections~2--4 against its source JSON certificate.
+\item Checks $X_{22}$ (raw and lifted) and all three $\mathcal{W}_{80}(\mathbb{R})$ witnesses at $160$-digit \texttt{Decimal} precision with a one-step Newton check, confirming residual $\le 2\times 10^{-139}$, orthogonality error $\le 2\times 10^{-139}$, $\det(X|_{\mathbf{1}_5^\perp}) < 0$, and entry separation $> 10^{-4}$.
+\item Compiles all five flagship C++20 sources with \texttt{g++ -O2 -std=c++20} (adding \texttt{-mavx2 -mbmi2} on \texttt{x86\_64}) inside a temporary directory, runs \texttt{--self-test} on each (\texttt{mod5\_exact\_v13.cpp}, \texttt{general\_s2\_fast\_v14.cpp}, \texttt{climb\_v0\_distinct\_v9.cpp}, \texttt{general\_s2\_fast\_v13\_w160.cpp}, and \texttt{hunt\_23\_mod5\_v3.cpp}), executes bounded frontier micro-replays on four exhaustors, and removes all temporary binaries.
+\item Executes six destructive negative controls: duplicate grid entry, non-positive entry without \texttt{--lift}, the $5\times 5$ Siamese normal magic square, a $1$-byte tamper against a mirrored copy of \texttt{frontier\_r13.json} checked by \texttt{verify\_manifest.py}, a $+10^{-6}$ perturbation of coordinate $u_0$ in the first $\mathcal{W}_{80}(\mathbb{R})$ witness, and invalid mode arguments passed to \texttt{mod5\_exact\_v13} and \texttt{hunt\_23\_mod5\_v3}. All six must be rejected.
+\end{enumerate}
+
+The public repository and software mirror are targeted at \url{https://github.com/kingsgold/bimagic5-bounds-and-geometry} under the MIT license.
+
+\begin{thebibliography}{11}
+
+\bibitem{boyer_enigmas}
+C.~Boyer,
+\emph{Enigmas on Magic Squares (Enigma \#2: $5\times 5$ bimagic square)},
+\url{http://www.multimagie.com/English/Enigmas.htm}, accessed December 31, 2026.
+
+\bibitem{boyer2005}
+C.~Boyer,
+\emph{Some notes on the magic squares of squares problem},
+The Mathematical Intelligencer \textbf{27} (2005), no.~2, 52--64.
+DOI: \url{https://doi.org/10.1007/bf02985794}.
+
+\bibitem{choudhry2026}
+A.~Choudhry,
+\emph{Construction of parametrized families of general pseudo-bimagic and bimagic squares},
+arXiv:2610.00915 (2026).
+
+\bibitem{cox2015}
+D.~A.~Cox, J.~Little, and D.~O'Shea,
+\emph{Ideals, Varieties, and Algorithms},
+Undergraduate Texts in Mathematics, Springer, 2015.
+DOI: \url{https://doi.org/10.1007/978-3-319-16721-3}.
+
+\bibitem{faugere1999}
+J.-C.~Faug\`ere,
+\emph{A new efficient algorithm for computing Gr\"obner bases ($F_4$)},
+Journal of Pure and Applied Algebra \textbf{139} (1999), no.~1--3, 61--88.
+DOI: \url{https://doi.org/10.1016/s0022-4049(99)00005-5}.
+
+\bibitem{fglm1993}
+J.-C.~Faug\`ere, P.~Gianni, D.~Lazard, and T.~Mora,
+\emph{Efficient computation of zero-dimensional Gr\"obner bases by change of ordering},
+Journal of Symbolic Computation \textbf{16} (1993), no.~4, 329--344.
+DOI: \url{https://doi.org/10.1006/jsco.1993.1051}.
+
+\bibitem{flores2025}
+D.~Flores,
+\emph{Existence of $K$-multimagic squares and magic squares of $k$th powers with distinct entries},
+Bulletin of the Australian Mathematical Society \textbf{112} (2025), no.~3, 441--448.
+DOI: \url{https://doi.org/10.1017/s0004972724001345}.
+
+\bibitem{keedwell2011}
+A.~D.~Keedwell,
+\emph{Gaston Tarry and multimagic squares},
+The Mathematical Gazette \textbf{95} (2011), no.~534, 454--468.
+DOI: \url{https://doi.org/10.1017/s0025557200003557}.
+
+\bibitem{lll1982}
+A.~K.~Lenstra, H.~W.~Lenstra, and L.~Lov\'asz,
+\emph{Factoring polynomials with rational coefficients},
+Mathematische Annalen \textbf{261} (1982), no.~4, 515--534.
+DOI: \url{https://doi.org/10.1007/bf01457454}.
+
+\bibitem{pan2021}
+F.~Pan, W.~Li, G.~Chen, and B.~Xin,
+\emph{A complete solution to the existence of normal bimagic squares of even order},
+Discrete Mathematics \textbf{344} (2021), no.~4, 112292.
+DOI: \url{https://doi.org/10.1016/j.disc.2021.112292}.
+
+\bibitem{serre1973}
+J.-P.~Serre,
+\emph{A Course in Arithmetic},
+Graduate Texts in Mathematics, Springer, 1973.
+DOI: \url{https://doi.org/10.1007/978-1-4684-9884-4}.
+
+\end{thebibliography}
+
+\end{document}

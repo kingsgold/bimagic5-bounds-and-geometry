@@ -1,0 +1,54 @@
+{
+  "round": 13,
+  "all_passed": true,
+  "protected_baselines_intact": [
+    "BRIEF.md",
+    "verify.py",
+    "r01..r12",
+    "tools/inspect_audit.py"
+  ],
+  "verify_self_test": "SELF_TEST_PASS",
+  "binary_self_tests": {
+    "mod5_exact_v13": "SELF_TEST_PASS",
+    "climb_v0_distinct_v9": "SELF_TEST_PASS",
+    "hunt_23_mod5_v3": "SELF_TEST_PASS",
+    "general_s2_fast_v13_w160": "SELF_TEST_PASS",
+    "general_s2_fast_v14": "SELF_TEST NWORDS=8/16/20/24 solutions=36"
+  },
+  "cold_replays": {
+    "track_a_w80_real_120digit_witnesses_verified": 3,
+    "track_b_1mod5_9372520_9374970": "tested=50, sols=0, 6.27s",
+    "track_b_2mod5_9372530_9374980": "tested=50, sols=0, 5.48s",
+    "track_c_climb_v9_244802_245000": "skels=55895616, nodes=27151025, sols=0, 23.42s",
+    "track_c_hunt_23_all_61902_62000": "tested=50, tot_nr0=10802671, sols=0, 38.51s",
+    "track_d_v14_582102_582300": "skels=28128922, nodes=1, sols=0, 13.45s"
+  },
+  "verified_bounds_r13": {
+    "w80_real_audit": "NON_EMPTY (8917/20000 smooth dist=25, 3 polished to 139 digits); cyclic Q(sqrt5) in O^+_48",
+    "rank3_nullvec_H6": {
+      "orbits": 1089,
+      "nonempty": 65,
+      "outside_dist20": 4,
+      "dist25_Q": 0
+    },
+    "direct_14d_sa": {
+      "starts": 3251,
+      "evals": 412004070,
+      "best_score_d25": 17,
+      "best_rel_def": "4.3806e-06"
+    },
+    "unified_positive_min_s2_centered": 375000.8,
+    "unified_positive_forbidden_box": [
+      1,
+      560
+    ],
+    "five_div_S1_min_s2": 582302,
+    "five_div_S1_forbidden_box": [
+      -347,
+      347
+    ],
+    "v0_repeats_dist_ge_16_min_s2": 245002,
+    "five_div_S1_23_24_min_s2": 62002,
+    "top10_16M_32M_sols": 0
+  }
+}

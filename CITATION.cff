@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use these certified lower bounds, algebraic/p-adic/real geometry certificates, C++20 exhaustors, or near-miss witnesses for 5x5 bimagic squares, please cite this repository."
-title: "Certified Lower Bounds, p-Adic Obstructions, and Algebraic/Real Geometry of 5x5 Bimagic Squares"
+title: "Certified Lower Bounds, 5-Adic Obstructions, and Algebraic/Real Geometry of 5x5 Bimagic Squares"
 authors:
   - family-names: "Li"
     given-names: "Zining"
@@ -8,7 +8,7 @@ authors:
 repository-code: "https://github.com/kingsgold/bimagic5-bounds-and-geometry"
 license: "MIT"
 version: "1.0.0"
-date-released: "2026-12-18"
+date-released: "2026-12-31"
 keywords:
   - bimagic squares
   - magic squares

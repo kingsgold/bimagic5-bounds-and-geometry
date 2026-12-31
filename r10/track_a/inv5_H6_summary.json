@@ -1,0 +1,501 @@
+{
+  "box": "H=6 shell: [-6, 6]^7 \\ [-5, 5]^7 primitive gcd=1 canonical sign, BOTH dir=A and dir=B",
+  "logs": [
+    "r10/track_a/hunt_inv5_A_H6_x0_0_2.log",
+    "r10/track_a/hunt_inv5_A_H6_x0_3_6.log",
+    "r10/track_a/hunt_inv5_B_H6_x0_0_2.log",
+    "r10/track_a/hunt_inv5_B_H6_x0_3_6.log"
+  ],
+  "shells": {
+    "hunt_inv5_A_H6_x0_0_2": {
+      "dir": "A",
+      "H": 6,
+      "min_H": 6,
+      "x0_range": [
+        0,
+        2
+      ],
+      "time_s": 15.4325,
+      "total_prim": 7478000,
+      "canon_orbits": 4211722,
+      "rank_hist": [
+        0,
+        0,
+        0,
+        1,
+        905,
+        4210816
+      ],
+      "rank_drop": 906,
+      "rkC4_p1_rej": 4183489,
+      "rkC4_p2_rej": 0,
+      "candidates": 27327
+    },
+    "hunt_inv5_A_H6_x0_3_6": {
+      "dir": "A",
+      "H": 6,
+      "min_H": 6,
+      "x0_range": [
+        3,
+        6
+      ],
+      "time_s": 24.5228,
+      "total_prim": 13743088,
+      "canon_orbits": 6798688,
+      "rank_hist": [
+        0,
+        0,
+        0,
+        3,
+        1033,
+        6797652
+      ],
+      "rank_drop": 1036,
+      "rkC4_p1_rej": 6749452,
+      "rkC4_p2_rej": 0,
+      "candidates": 48200
+    },
+    "hunt_inv5_B_H6_x0_0_2": {
+      "dir": "B",
+      "H": 6,
+      "min_H": 6,
+      "x0_range": [
+        0,
+        2
+      ],
+      "time_s": 14.1027,
+      "total_prim": 7478000,
+      "canon_orbits": 3706667,
+      "rank_hist": [
+        0,
+        0,
+        0,
+        10,
+        2123,
+        3704534
+      ],
+      "rank_drop": 2133,
+      "rkC4_p1_rej": 3676913,
+      "rkC4_p2_rej": 0,
+      "candidates": 27621
+    },
+    "hunt_inv5_B_H6_x0_3_6": {
+      "dir": "B",
+      "H": 6,
+      "min_H": 6,
+      "x0_range": [
+        3,
+        6
+      ],
+      "time_s": 21.9389,
+      "total_prim": 13743088,
+      "canon_orbits": 5860630,
+      "rank_hist": [
+        0,
+        0,
+        0,
+        8,
+        4216,
+        5856406
+      ],
+      "rank_drop": 4224,
+      "rkC4_p1_rej": 5820386,
+      "rkC4_p2_rej": 0,
+      "candidates": 36020
+    }
+  },
+  "totals_dir_A": {
+    "total_prim": 21221088,
+    "canon_orbits": 11010410,
+    "rank_hist": [
+      0,
+      0,
+      0,
+      4,
+      1938,
+      11008468
+    ],
+    "rank_drop": 1942,
+    "rkC4_p1_rej": 10932941,
+    "rkC4_p2_rej": 0,
+    "candidates": 75527,
+    "time_s": 39.955
+  },
+  "totals_dir_B": {
+    "total_prim": 21221088,
+    "canon_orbits": 9567297,
+    "rank_hist": [
+      0,
+      0,
+      0,
+      18,
+      6339,
+      9560940
+    ],
+    "rank_drop": 6357,
+    "rkC4_p1_rej": 9497299,
+    "rkC4_p2_rej": 0,
+    "candidates": 63641,
+    "time_s": 36.042
+  },
+  "num_candidates": 139168,
+  "num_rank_drop": 8299,
+  "closed_form_stats": {
+    "rkC_3_closed_form": 138956,
+    "rkC3_rational_hit": 6350,
+    "exact_Q_hits": 11546,
+    "rkC3_not_on_conic": 68275,
+    "rkC3_u3_zero": 64323,
+    "rkC_2_2var": 212,
+    "rkC3_irrational": 8
+  },
+  "rd_and_rkC_le2_stats": {
+    "rkC2_zero_dim": 155,
+    "rkC2_pos_dim": 8,
+    "rkC2_unit": 49,
+    "RD_rk4_unit": 2214,
+    "RD_rk4_zero_dim": 5919,
+    "RD_rk4_pos_dim": 144,
+    "RD_rk3_unit": 4,
+    "RD_rk3_zero_dim": 14,
+    "RD_rk3_pos_dim": 4
+  },
+  "pos_dim_checked": 156,
+  "best_pos_slice_dist": 5,
+  "pos_slice_dist_hist": {
+    "4": 31,
+    "5": 125
+  },
+  "exact_hits_per_src": {
+    "hunt_inv5_A_H6_x0_0_2.log": 2246,
+    "hunt_inv5_A_H6_x0_3_6.log": 4152,
+    "hunt_inv5_B_H6_x0_0_2.log": 1436,
+    "hunt_inv5_B_H6_x0_3_6.log": 3712
+  },
+  "unique_proj_pts": 11545,
+  "unique_g32_orbits": 7565,
+  "dist_histogram": {
+    "2": 2,
+    "3": 528,
+    "4": 3619,
+    "5": 6348,
+    "6": 922,
+    "7": 34,
+    "8": 73,
+    "9": 2,
+    "10": 1,
+    "11": 4,
+    "12": 11,
+    "14": 2
+  },
+  "best_dist_Q": 14,
+  "in_latin_8": 9743,
+  "in_Upi_120": 8519,
+  "in_both_latin_and_Upi": 6716,
+  "strictly_outside_latin_union_Upi": 0,
+  "strictly_outside_samples": [],
+  "small_samples": [
+    {
+      "src": "hunt_inv5_A_H6_x0_0_2.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        1,
+        -6,
+        5,
+        -6
+      ],
+      "Y": [
+        "7",
+        "1",
+        "5",
+        "12",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 5,
+      "in_latin": true,
+      "in_Upi": false
+    },
+    {
+      "src": "hunt_inv5_A_H6_x0_0_2.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        5,
+        -6,
+        1,
+        -6
+      ],
+      "Y": [
+        "11",
+        "5",
+        "1",
+        "12",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 5,
+      "in_latin": true,
+      "in_Upi": false
+    },
+    {
+      "src": "hunt_inv5_A_H6_x0_0_2.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        6,
+        -5,
+        -1,
+        -5
+      ],
+      "Y": [
+        "11",
+        "6",
+        "-1",
+        "10",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 5,
+      "in_latin": true,
+      "in_Upi": false
+    },
+    {
+      "src": "hunt_inv5_A_H6_x0_0_2.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        0,
+        6,
+        -1,
+        -5,
+        -1
+      ],
+      "Y": [
+        "7",
+        "6",
+        "-5",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 5,
+      "in_latin": true,
+      "in_Upi": false
+    },
+    {
+      "src": "hunt_inv5_A_H6_x0_0_2.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        1,
+        -6,
+        -6,
+        1,
+        0
+      ],
+      "Y": [
+        "-6",
+        "-6",
+        "0",
+        "6",
+        "0",
+        "-5",
+        "0"
+      ],
+      "dist": 5,
+      "in_latin": true,
+      "in_Upi": true
+    },
+    {
+      "src": "hunt_inv5_A_H6_x0_0_2.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        1,
+        -6,
+        -1,
+        6,
+        0
+      ],
+      "Y": [
+        "-6",
+        "-6",
+        "5",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 4,
+      "in_latin": true,
+      "in_Upi": true
+    },
+    {
+      "src": "hunt_inv5_A_H6_x0_0_2.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        1,
+        -6,
+        0,
+        5,
+        1
+      ],
+      "Y": [
+        "7",
+        "6",
+        "-4",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 4,
+      "in_latin": true,
+      "in_Upi": true
+    },
+    {
+      "src": "hunt_inv5_A_H6_x0_0_2.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        1,
+        -6,
+        1,
+        4,
+        2
+      ],
+      "Y": [
+        "8",
+        "6",
+        "-3",
+        "3",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 5,
+      "in_latin": true,
+      "in_Upi": false
+    },
+    {
+      "src": "hunt_inv5_A_H6_x0_0_2.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        1,
+        -6,
+        2,
+        3,
+        3
+      ],
+      "Y": [
+        "9",
+        "6",
+        "-2",
+        "5",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 5,
+      "in_latin": true,
+      "in_Upi": false
+    },
+    {
+      "src": "hunt_inv5_A_H6_x0_0_2.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        1,
+        -6,
+        3,
+        2,
+        4
+      ],
+      "Y": [
+        "10",
+        "6",
+        "-1",
+        "7",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 5,
+      "in_latin": true,
+      "in_Upi": false
+    },
+    {
+      "src": "hunt_inv5_A_H6_x0_0_2.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        1,
+        -6,
+        4,
+        1,
+        5
+      ],
+      "Y": [
+        "11",
+        "6",
+        "0",
+        "9",
+        "0",
+        "0",
+        "0"
+      ],
+      "dist": 4,
+      "in_latin": true,
+      "in_Upi": true
+    },
+    {
+      "src": "hunt_inv5_A_H6_x0_0_2.log",
+      "dir": "A",
+      "X": [
+        0,
+        0,
+        1,
+        -6,
+        6,
+        -1,
+        -6
+      ],
+      "Y": [
+        "0",
+        "-7",
+        "-11",
+        "0",
+        "13",
+        "0",
+        "0"
+      ],
+      "dist": 4,
+      "in_latin": true,
+      "in_Upi": true
+    }
+  ],
+  "dist25_verified": [],
+  "time_s": 148.22
+}
